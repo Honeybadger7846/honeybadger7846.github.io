@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seat View Studio</title>
+<meta name="theme-color" content="#1f1e1d">
+<meta name="application-name" content="Seat View Studio">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/favicon.ico" sizes="any">
+<link rel="icon" href="./icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <script type="module" crossorigin src="./assets/index-_U9BEjTd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CRRmzWwQ.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="accent-grad-icon" gradientUnits="userSpaceOnUse" x1="0.6" y1="4.9" x2="15.4" y2="11.1"><stop offset="0" stop-color="#FFC43D"/><stop offset=".45" stop-color="#FF5277"/><stop offset="1" stop-color="#C440FF"/></linearGradient></defs></svg>
+<div id="topbar">
+  <div class="tb-brand">Seat View Studio</div>
+  <span class="mode-chip" id="mode-chip" title="Free roam · Edit Field (M) · Edit Cameras (C) · Render (export session)">Free roam</span>
+  <div class="tb-group" id="tb-export">
+    <span class="tb-label">Export</span>
+    <button type="button" class="btn btn-primary" id="btn-start-export">Start export session</button>
+    <div id="session-controls" class="tb-inner" hidden>
+      <span class="session-info" id="session-info">Section 1 / 1 · 0 saved</span>
+      <button type="button" class="btn" id="btn-nav-prev" title="Previous section (←)">◀ Prev</button>
+      <button type="button" class="btn btn-save" id="btn-step-export" title="Save and go to next section (R)">Save · R</button>
+      <button type="button" class="btn" id="btn-nav-next" title="Next section without saving (→)">Next ▶</button>
+      <button type="button" class="btn" id="btn-next-unsaved" title="Go to the next section without an image (N)">Unsaved · N</button>
+      <button type="button" class="btn" id="btn-tuner-reset" title="Back to the section pose (U)">Reset · U</button>
+      <button type="button" class="btn" id="btn-export-all" title="Render every section with its offsets. Sections saved by hand (R) are kept. Esc stops.">Export all</button>
+      <button type="button" class="btn" id="btn-review" title="All sections as thumbnails, before you download">Review</button>
+      <button type="button" class="btn btn-primary" id="btn-finish-export" title="Download the saved sections as a ZIP and end the session">Download</button>
+      <button type="button" class="btn btn-danger" id="btn-cancel-export" title="End the session and discard the saved sections">Cancel</button>
+    </div>
+  </div>
+  <div class="tb-group" id="tb-camera">
+    <span class="tb-label">Camera</span>
+    <button type="button" class="btn" id="btn-seat-move" title="Camera mode: select seat cameras (dots) and move them all by the same amount: drag = sideways, Ctrl+drag = toward the centre of the view, Alt+drag = forward/back (C)">Edit Cameras · C</button>
+    <button type="button" class="btn" id="btn-step-mode" title="Step Cameras: go through the cameras one by one in render order (N next, P previous) and put each one where the view is (U)">Step Cameras</button>
+    <button type="button" class="btn" id="btn-venue-map" title="Place the section cameras from an SVG venue map laid over a top view of the splat">Venue map</button>
+  </div>
+  <div class="tb-group" id="tb-field">
+    <span class="tb-label">Field</span>
+    <button type="button" class="btn" id="btn-pitch-place" title="Click the 4 corners of the scanned pitch on the splat (1 top-left, 2 top-right, 3 bottom-right, 4 bottom-left) and the field appears there (F)">Place field · F</button>
+    <button type="button" class="btn" id="btn-pitch-edit" title="Show the 4 corner dots and the centre handle: drag them to line the field up (M)">Edit Field · M</button>
+  </div>
+  <div class="tb-spacer"></div>
+  <label class="chip chip-all" title="Show / hide all guides (G)"><input type="checkbox" id="guides-all" checked><span>Show guides</span></label>
+  <button type="button" id="btn-copy-image" class="hdr-btn help-btn" title="Render the current view and copy it to the clipboard, ready to paste (B)"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>Copy image · B</span></button>
+  <button type="button" id="btn-show-help" class="hdr-btn help-btn" title="Manual (H)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M6.2 6.3a1.9 1.9 0 1 1 2.6 1.8c-.5.2-.8.6-.8 1.1v.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="8" cy="11.4" r=".8" fill="currentColor"/></svg><span>Manual · H</span></button>
+</div>
+<div id="main">
+  <div id="stage">
+    <div id="viewport">
+      <canvas id="glcanvas"></canvas>
+      <!-- Guides (seat dots, names, mini-map): a separate layer, never exported -->
+      <canvas id="guides-canvas"></canvas>
+      <button type="button" id="btn-focus" class="btn btn-primary overlay-btn" hidden>Focus camera · V</button>
+      <!-- Shift+drag target stem (overlay only, never in the export) -->
+      <svg id="target-stem-svg"></svg>
+      <!-- Pitch corner handles + click order (overlay only, never in the export) -->
+      <svg id="pitch-svg"></svg>
+      <!-- Move cameras: box selection (overlay only) -->
+      <div id="seat-box" hidden></div>
+
+      <!-- Seat HUD (overlay only, never in the export) -->
+      <div id="seat-hud-overlay">
+        <div id="seat-hud-title">Section —</div>
+        <div id="seat-hud-sub">—</div>
+      </div>
+
+      <div id="drop-hint">
+      </div>
+      <div id="overlay"></div>
+      <div id="toast"></div>
+      <input autocomplete="off" type="file" id="file-input" multiple accept=".ply,.obj,.gltf,.glb,.stl,.bin,.mtl,.png,.jpg,.jpeg,.json,.xml,.psx,.txt" style="display:none">
+    </div>
+  </div>
+
+  <div id="panel-resizer" title="Drag to resize the side menu (double-click: default width)"></div>
+  <div id="panel">
+    <!-- MOVE CAMERAS (camera mode, C) -->
+    <div class="section" id="sec-cams" hidden>
+      <div class="section-title">Edit Cameras <span class="title-note">C or Esc to leave</span></div>
+      <div class="hint" id="seat-move-info">0 selected · 0 moved</div>
+      <div class="btn-group" style="margin-top:6px">
+        <button type="button" class="btn" id="btn-add-cam" title="Add a camera (a new section) where the view camera is now, with a name you choose. Saved in camera.json.">Add camera here</button>
+      </div>
+      <div class="btn-group" style="margin-top:6px">
+        <button type="button" class="btn" id="btn-seat-goto" title="Fly the view to the first selected camera, as it renders" hidden>Move to camera</button>
+      </div>
+      <div class="btn-group" id="seat-here-row" hidden>
+        <button type="button" class="btn" id="btn-focus-field" title="Turn the view (without moving it) to look at the camera target on the field, the way the renders aim, to see how it looks from here">Focus on field</button>
+        <button type="button" class="btn btn-primary" id="btn-seat-here" title="Put the selected camera (or the one within 5 m) exactly where the view is now: its height and position (P)">Update Camera Position · P</button>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn" id="btn-seat-height" title="Give every selected camera the height of the FIRST one you selected (click it first, then Shift+click or Shift+drag a box around the others) (Y). Ctrl+Z undoes." disabled>Set height from first camera · Y</button>
+        <button type="button" class="btn" id="btn-seat-dist" title="Put every selected camera at the same distance from the field edge as the FIRST one you selected, keeping its height. A row ends up on one straight line along the side it faces (L). Ctrl+Z undoes." disabled>Align to first camera · L</button>
+        <button type="button" class="btn" id="btn-seat-even" title="Keep the FIRST and LAST cameras you selected where they are and spread the ones in between at equal gaps along the line between them. Heights and distance to the field stay (T). Ctrl+Z undoes." disabled>Space evenly · T</button>
+      </div>
+      <div class="hint">Click a dot to select · Shift+click adds · Shift+drag on empty space = box · drag = sideways · Ctrl+drag = toward the centre of the view · Alt+drag = forward/back · Ctrl+A all · Esc none · Del reset · Ctrl+Z undo</div>
+    </div>
+
+    <!-- STEP CAMERAS (one camera at a time, in render order) -->
+    <div class="section" id="sec-step" hidden>
+      <div class="section-title">Step Cameras <span class="title-note">Esc to leave</span></div>
+      <div class="hint" id="step-info">No camera</div>
+      <div class="hint" id="step-offset" style="white-space:pre-line"></div>
+      <div class="btn-group" style="margin-top:6px">
+        <button type="button" class="btn" id="btn-step-prev" title="Go to the previous camera in render order (P)">Previous · P</button>
+        <button type="button" class="btn" id="btn-step-next" title="Go to the next camera in render order (N)">Next · N</button>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn" id="btn-step-focus" title="Turn the view (without moving it) to look at the camera target on the field, the way the renders aim">Focus on field</button>
+      </div>
+      <div class="btn-group">
+        <button type="button" class="btn btn-primary" id="btn-step-here" title="Put this camera exactly where the view is now (U). Ctrl+Z undoes.">Update Camera Position · U</button>
+      </div>
+      <div class="pitch-checks"><label title="N / P move the view to the next camera's position but keep the view's current height. Set a good height on the first camera, press U, then N, adjust the position, U, and so on."><input autocomplete="off" type="checkbox" id="step-keep-height"> Keep height from previous camera</label></div>
+      <div class="pitch-checks"><label title="After Update Camera Position (U), go straight on to the next camera in render order."><input autocomplete="off" type="checkbox" id="step-auto-next"> Go to next camera after update</label></div>
+      <div class="pitch-checks"><label title="Going to a camera (N / P) puts the view at the same offset from its original position as the camera you come from has from its own: right and forward as a % of the distance to the field, height as a % of the height above the field, on each camera's own axes. U saves it."><input autocomplete="off" type="checkbox" id="step-same-offset"> Apply same offset as previous camera</label></div>
+      <div class="hint">N next · P previous · U update camera position · Ctrl+Z undo · Esc leave</div>
+    </div>
+
+    <!-- 1. INPUTS -->
+    <div class="section" id="sec-scene">
+      <div class="section-title" data-key="scene">1 · Scene</div>
+      <div class="step" id="step-cams"><span class="dot"></span><span class="step-label">Cameras</span><span class="step-val" id="st-cams">drop COLMAP folder</span></div>
+      <div class="row" id="ds-component-row" style="display:none">
+        <div class="label"><span>Component</span></div>
+        <select autocomplete="off" id="ds-component"></select>
+      </div>
+      <div class="btn-group" id="project-row">
+        <button type="button" class="btn" id="btn-save-project" title="Download camera.json: target, width, FOV, level horizon and all offsets">Export camera</button>
+        <button type="button" class="btn" id="btn-load-project" title="Load a camera.json (or an exported ZIP). You can also drop it on the viewport.">Import camera</button>
+      </div>
+      <input autocomplete="off" type="file" id="project-input" accept=".json,.zip,application/json,application/zip" hidden>
+    </div>
+
+    <!-- 2. EXPORT SETTINGS (live during a session) -->
+    <div class="section" id="sec-output">
+      <div class="section-title" data-key="output">2 · Output</div>
+      <div class="field"><label for="exp-width">Width</label>
+        <input autocomplete="off" type="number" id="exp-width" class="num" value="4096" step="2" min="64">
+        <span class="unit" id="exp-size">× 2048</span></div>
+      <div class="field"><label for="exp-fov">FOV</label>
+        <input autocomplete="off" type="number" id="exp-fov" class="num" value="180" step="1" min="10" max="360">
+        <span class="unit">°</span></div>
+      <div class="field"><label for="aim-pct" title="Every render looks at the field centre, this % of the camera's height above the field (max 10 % of the field length). 0 = the centre spot on the grass. Higher = less tilt down.">Aim</label>
+        <input autocomplete="off" type="number" id="aim-pct" class="num" value="40" step="5" min="0" max="100" title="Field / floor: aim height as % of the camera height">
+        <input autocomplete="off" type="number" id="aim-stage" class="num" value="2" step="0.25" min="0" max="20" title="Concert with a stage: aim this many metres above the stage deck, at the middle of the stage front">
+        <span class="unit" title="% of the camera height · m above the stage">% · m stage</span></div>
+      <details class="sub" data-key="offsets" hidden><summary>Section offsets <span class="title-note">height · right · forward</span></summary>
+      <div class="field"><label for="exp-height">Height</label>
+        <button type="button" class="step-btn" data-target="exp-height" data-dir="-1">−</button>
+        <input autocomplete="off" type="number" id="exp-height" class="num" value="0.000" step="0.001">
+        <button type="button" class="step-btn" data-target="exp-height" data-dir="1">+</button></div>
+      <div class="field"><label for="exp-right">Right</label>
+        <button type="button" class="step-btn" data-target="exp-right" data-dir="-1">−</button>
+        <input autocomplete="off" type="number" id="exp-right" class="num" value="0.000" step="0.001">
+        <button type="button" class="step-btn" data-target="exp-right" data-dir="1">+</button></div>
+      <div class="field"><label for="exp-forward">Forward</label>
+        <button type="button" class="step-btn" data-target="exp-forward" data-dir="-1">−</button>
+        <input autocomplete="off" type="number" id="exp-forward" class="num" value="0.000" step="0.001">
+        <button type="button" class="step-btn" data-target="exp-forward" data-dir="1">+</button></div>
+      <div class="toggle-row hint-row"><span title="Offsets for the current section only; the others keep the global ones">This section only</span>
+        <label class="toggle" title="Tick to give the current section its own Height / Right / Forward. Untick to go back to the global offsets."><input autocomplete="off" type="checkbox" id="own-offsets" disabled><span class="track"></span></label></div>
+      <button type="button" class="btn" id="btn-offsets-from-cam" title="Set Height / Right / Forward to where the camera is now, relative to its section (P)">Use camera position · P</button>
+      </details>
+      <details class="sub" data-key="output-opts"><summary>Options <span class="title-note">R keeps position · level horizon</span></summary>
+      <div class="toggle-row hint-row"><span title="When you moved the camera in a session, R saves that spot as the section's own offsets, so it is used again (U, coming back, next session, camera.json)">R keeps camera position</span>
+        <label class="toggle" title="On: R stores where the camera is as this section's own offsets. Off: R only renders, the section keeps its offsets."><input autocomplete="off" type="checkbox" id="keep-pos" checked><span class="track"></span></label></div>
+      <div class="toggle-row hint-row"><span>Level horizon</span>
+        <label class="toggle" title="On: sections and Focus camera use a perfectly level horizon. Off: keep the slight tilt of each COLMAP section camera."><input autocomplete="off" type="checkbox" id="level-horizon"><span class="track"></span></label>
+        <span class="hint" id="step-hint">step 0.001</span></div>
+      </details>
+    </div>
+
+    <!-- PITCH LAYER (clean pitch + goals through the same fisheye) -->
+    <div class="section" id="sec-pitch">
+      <div class="section-title" data-key="pitch">Pitch layer <span class="title-note">for the AI pass</span></div>
+      <div class="step" id="step-pitch"><span class="dot"></span><span class="step-label">Field</span><span class="step-val" id="st-pitch">not placed</span></div>
+      <div class="field" style="margin-top:6px"><label for="pitch-mode">Mode</label>
+        <select autocomplete="off" id="pitch-mode">
+          <option value="football">Football (pitch + goals)</option>
+          <option value="concert">Concert (floor, no goals)</option>
+        </select></div>
+      <details class="sub" data-key="pitch-align"><summary>Align field <span class="title-note">height · square up · per section</span></summary>
+      <div class="field"><label for="pitch-height">Height</label>
+        <button type="button" class="step-btn" id="pitch-h-down" title="Lower the whole field (PgDn in edit mode, Shift ×10)">−</button>
+        <input autocomplete="off" type="number" id="pitch-height" class="num" value="0.000" step="0.01" disabled>
+        <button type="button" class="step-btn" id="pitch-h-up" title="Raise the whole field (PgUp in edit mode, Shift ×10)">+</button>
+        <span class="unit">m</span></div>
+      <div class="btn-group">
+        <button type="button" class="btn" id="btn-pitch-rect" title="Square the 4 corners into the best-fitting rectangle (keeps centre, size and direction)">Square up</button>
+        <button type="button" class="btn" id="btn-pitch-snap" title="Move each visible corner straight onto the splat under it (sets the field's tilt from the scan)">Corners on splat</button>
+        <button type="button" class="btn" id="btn-pitch-undo" title="Undo the last field change (Ctrl+Z in edit mode)">Undo</button>
+      </div>
+      <div class="pitch-measure" id="pitch-measure"></div>
+      <div class="pitch-checks" style="margin-top:6px">
+        <label title="In an export session: this section has its own field. Untick to go back to the global field."><input autocomplete="off" type="checkbox" id="pitch-own" disabled> This section only</label>
+        <label title="In an export session, the first edit of a section's field gives it its own field (the others keep theirs). Off: edits change the global field."><input autocomplete="off" type="checkbox" id="pitch-auto-own" checked> Edits in a session are per section</label>
+      </div>
+      <div class="hint-row pitch-own-row"><span class="hint" id="pitch-own-info"></span>
+        <button type="button" class="mini-btn" id="btn-pitch-own-clear" title="Remove every section's own field">reset all</button></div>
+      </details>
+      <details class="sub" data-key="pitch-look"><summary>Look <span class="title-note">texture · grass · goals · lines</span></summary>
+      <div class="field"><label>Texture</label>
+        <button type="button" class="btn" id="btn-pitch-tex" title="Load a top-down pitch SVG (or a PNG / JPG floor). You can also drop an .svg on the viewport.">Load SVG / image</button></div>
+      <div class="hint pitch-tex-name" id="pitch-tex-name">built-in pitch plan</div>
+      <input autocomplete="off" type="file" id="pitch-tex-input" accept=".svg,.png,.jpg,.jpeg,image/svg+xml,image/png,image/jpeg" hidden>
+      <div class="field" style="margin-top:6px"><label for="pitch-margin" title="Run-off drawn in the SVG around the touch and goal lines">Margin</label>
+        <input autocomplete="off" type="number" id="pitch-margin" class="num" value="0" step="0.1" min="0">
+        <span class="unit">m in SVG</span></div>
+      <div class="field"><label for="pitch-repeat" title="Concert floors: repeat the image every N metres. 0 stretches it over the whole field.">Tile</label>
+        <input autocomplete="off" type="number" id="pitch-repeat" class="num" value="0" step="0.5" min="0">
+        <span class="unit">m (0 = stretch)</span></div>
+      <div id="pitch-grass-row">
+        <div class="field"><label for="pitch-grass-goal" title="Grass drawn past the goal lines and touchlines, in metres (0 = none)">Grass</label>
+          <input autocomplete="off" type="number" id="pitch-grass-goal" class="num" value="6" step="0.5" min="0" title="Metres of grass beyond the goal lines">
+          <input autocomplete="off" type="number" id="pitch-grass-touch" class="num" value="5" step="0.5" min="0" title="Metres of grass beyond the touchlines">
+          <span class="unit">m goal · touch</span></div>
+        <div class="field"><label title="Grass colours (two mowing stripes) and how many stripes span the pitch length (0 = plain)">Stripes</label>
+          <input autocomplete="off" type="color" id="pitch-grass-a" value="#70b949" title="Stripe colour 1">
+          <input autocomplete="off" type="color" id="pitch-grass-b" value="#80d14f" title="Stripe colour 2">
+          <input autocomplete="off" type="number" id="pitch-stripes" class="num" value="0" step="1" min="0" title="Stripes in the grass outside the plan, counted over the pitch length (0 = plain colour 1, like the house design)"></div>
+        <div class="field"><label title="Colour of the concrete on the outer edge of the grass border, and how much of the border it covers (%). Pick the colour from the scan: press Pick, then click the view.">Concrete</label>
+          <input autocomplete="off" type="color" id="pitch-concrete" value="#3d3d40" title="Concrete colour">
+          <button type="button" class="btn" id="btn-pick-concrete" title="Colour picker: press, then click anywhere on the view. The colour under the cursor (the scan, without the field overlay) becomes the concrete colour. Esc cancels.">Pick from view</button>
+          <input autocomplete="off" type="number" id="pitch-concrete-pct" class="num" value="15" step="1" min="0" max="100" title="Concrete width: % of the grass border, at its outer edge (0 = no concrete)">
+          <span class="unit">%</span></div>
+      </div>
+      <div class="field"><label for="pitch-units" title="Scene units per metre. 1 if the splat is in metres. Sizes goals and the metre readouts.">Units/m</label>
+        <input autocomplete="off" type="number" id="pitch-units" class="num" value="1" step="any" min="0">
+        <button type="button" class="btn" id="btn-pitch-units" title="Set Units/m from the aligned field: you enter its real length (default 105 m)">From field</button></div>
+      <div class="pitch-checks">
+        <label><input autocomplete="off" type="checkbox" id="pitch-goals" checked> Goals</label>
+        <label><input autocomplete="off" type="checkbox" id="pitch-flags" checked> Corner flags</label>
+      </div>
+      <div class="field"><label for="pitch-thick" title="Thickness multiplier: goal posts and crossbar, net lines, flag poles (×2 = the venue map's sizes). Thicker reads better for the AI pass.">Thicker</label>
+        <input autocomplete="off" type="number" id="pitch-thick" class="num" value="2" step="0.25" min="0.25" max="10" title="Goals, nets and flags (× real size)">
+        <input autocomplete="off" type="number" id="pitch-line-thick" class="num" value="2" step="0.25" min="0.25" max="10" title="Lines of the built-in plan (× 0.2 m)">
+        <span class="unit">× goals · × lines</span></div>
+      <div class="field"><label for="pitch-corner-r" title="Round the corners of the drawn field (grass border included), radius in metres. 0 = square corners.">Corners</label>
+        <input autocomplete="off" type="number" id="pitch-corner-r" class="num" value="0" step="0.5" min="0">
+        <span class="unit">m radius</span></div>
+      </details>
+      <details class="sub" id="concert-tools" data-key="concert" open><summary>Concert <span class="title-note">stage · dark walls</span></summary>
+        <div class="btn-group">
+          <button type="button" class="btn" id="btn-wall-add" title="Add a near-black wall at the view centre (20 × 0.4 × 10 m) to cover part of the stadium. Edit it like a hide box (M).">Add wall</button>
+        </div>
+        <div class="pitch-checks"><label title="A stage at one end of the field, centred across it, 7.5% of the field length in from the end edge"><input autocomplete="off" type="checkbox" id="stage-on" checked> Stage</label>
+          <label title="Put the stage at the opposite end of the field"><input autocomplete="off" type="checkbox" id="stage-flip" checked> Opposite end</label>
+          <label title="Coloured light beams from the stage: spots on both sides and on the back truss, and a fan of beams going up from the back towers"><input autocomplete="off" type="checkbox" id="stage-lights" checked> Lights</label></div>
+        <div class="pitch-checks"><label title="Simple 1.1 m crowd barriers along all four edges of the floor"><input autocomplete="off" type="checkbox" id="concert-rails" checked> Rails</label>
+          <label title="Hides the stadium behind the stage end of the floor: nothing of the scan behind that line is drawn (5x as wide as the floor, up to 300 m), so it is black there. Stands in front of the line still draw normally, like around the field."><input autocomplete="off" type="checkbox" id="concert-mist" checked> Mist wall</label></div>
+        <div class="field"><label for="concert-mist-off" title="Mist wall offset, % of the field length: 0 = on the floor's end edge behind the stage, positive = further back, negative = in toward the floor">Mist offset</label>
+          <input autocomplete="off" type="number" id="concert-mist-off" class="num" value="0" step="1" min="-100" max="300">
+          <span class="unit">% of the field</span></div>
+        <div class="field"><label title="Stage width as % of the field width, and depth (front to back) as % of the field length">Size</label>
+          <input autocomplete="off" type="number" id="stage-w" class="num" value="50" step="1" min="1" max="100" title="Width: % of the field width">
+          <input autocomplete="off" type="number" id="stage-d" class="num" value="18" step="1" min="1" max="92" title="Depth (front to back): % of the field length">
+          <span class="unit">% width · depth</span></div>
+        <div class="field"><label title="Stage deck height and roof height above the floor (m)">Height</label>
+          <input autocomplete="off" type="number" id="stage-deck" class="num" value="1.8" step="0.1" min="0.2" title="Deck height (m)">
+          <input autocomplete="off" type="number" id="stage-roof" class="num" value="14" step="0.5" min="4" title="Roof height (m)">
+          <span class="unit">m deck · roof</span></div>
+        <div class="hint" id="concert-info"></div>
+      </details>
+      <details class="sub" id="hide-details" data-key="pitch-hide"><summary>Hide splats <span class="title-note">old goals, ad boards</span></summary>
+      <div class="btn-group">
+        <button type="button" class="btn" id="btn-hide-goals" title="Put a hide box over each old goal (short sides of the field). Splats inside are not drawn.">Hide old goals</button>
+        <button type="button" class="btn" id="btn-hide-add" title="Add a hide box at the view centre (10 × 1.5 × 1.5 m, e.g. for an ad board)">Add box</button>
+        <button type="button" class="btn" id="btn-hide-del" title="Delete the selected box (Delete in edit mode)">Delete</button>
+      </div>
+      <div class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="hide-on" checked> Hide splats inside boxes</label>
+        <span class="hint" id="hide-info">no boxes</span></div>
+      <div id="box-fields" hidden>
+        <div class="field"><label>Size</label>
+          <input autocomplete="off" type="number" id="box-l" class="num" step="0.1" min="0.1" title="Length (m)">
+          <input autocomplete="off" type="number" id="box-w" class="num" step="0.1" min="0.1" title="Width (m)">
+          <input autocomplete="off" type="number" id="box-h" class="num" step="0.1" min="0.1" title="Height (m)">
+          <span class="unit">m L·W·H</span></div>
+        <div class="field"><label for="box-z">Bottom</label>
+          <input autocomplete="off" type="number" id="box-z" class="num" step="0.05" title="Height of the box bottom above the field (m)">
+          <span class="unit">m above field</span></div>
+      </div>
+      </details>
+      <details class="sub" data-key="pitch-bake"><summary>Render &amp; clean-up <span class="title-note">bake · remove scan · overlay</span></summary>
+      <div class="row">
+        <div class="label"><span class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="pitch-overlay"> Overlay on splat</label></span><span class="val" id="v-pitch-opacity">50%</span></div>
+        <input autocomplete="off" type="range" id="pitch-opacity" min="0" max="100" step="1" value="50" title="Overlay opacity (only for checking; the export layers are always full strength)">
+      </div>
+      <div class="pitch-checks"><label title="NAME.png gets the clean field (under the stands, which still cover it) and the goals. The scanned ground in the field area is removed. Edit mode (M) shows the raw scan for aligning."><input autocomplete="off" type="checkbox" id="pitch-bake" checked> Bake field + goals into the render</label></div>
+      <div class="pitch-checks"><label title="Draw the field over the scan, exactly as edit mode shows it: nothing is removed and no see-through stand splats smear over the field edges. Untick to draw it under the splats instead, so boards or a stand lip in front of the field can cover it (Remove / Clear below only apply then)."><input autocomplete="off" type="checkbox" id="pitch-ontop"> Field on top (like edit mode)</label></div>
+      <div class="pitch-checks"><label title="Seats and stands in front of the field hide it, and the goals, flags and logo mask, like in a real photo. Only fairly solid splats clearly in front of the field count, so the scanned grass and faint floaters never hide it."><input autocomplete="off" type="checkbox" id="pitch-occlude"> Seats in front hide the field</label></div>
+      <div class="field"><label for="pitch-slab" title="Inside the field + grass area, every splat below the field and up to this height above it is removed when baking">Remove</label>
+        <input autocomplete="off" type="number" id="pitch-slab" class="num" value="0.25" step="0.05" min="0">
+        <span class="unit">m of scan above field</span></div>
+      <div class="field"><label for="pitch-air" title="Floaters and boards: over the whole field + grass area (and at least this margin past the lines), every splat up to this height above the field is removed when baking. Stands further out stay.">Clear</label>
+        <input autocomplete="off" type="number" id="pitch-air" class="num" value="10" step="0.5" min="0" title="Height above the field (m)">
+        <input autocomplete="off" type="number" id="pitch-air-margin" class="num" value="1" step="0.5" min="0" title="Past the pitch lines (m)">
+        <span class="unit">m high · m past lines</span></div>
+      <div class="pitch-checks"><label title="Also remove big blurry splats (mostly from the stands) whose size makes them reach into the clear zone, even when their centre is outside it. Seat splats are far too small to be affected."><input autocomplete="off" type="checkbox" id="pitch-air-reach" checked> Also remove big splats reaching over the pitch</label></div>
+      <div class="toggle-row"><span title="Every saved section also gets NAME_pitch.png, NAME_goals.png (RGBA, transparent) + one STADIUM_cameras.json with every saved camera">Export pitch + goals layers</span>
+        <label class="toggle"><input autocomplete="off" type="checkbox" id="pitch-export"><span class="track"></span></label></div>
+      </details>
+      <details class="sub" data-key="pitch-json"><summary>Save / load <span class="title-note">pitch.json</span></summary>
+      <div class="btn-group">
+        <button type="button" class="btn" id="btn-pitch-save" title="Download STADIUM_pitch.json (corners, plane, size, settings and the SVG)">Save pitch.json</button>
+        <button type="button" class="btn" id="btn-pitch-load" title="Load a STADIUM_pitch.json. You can also drop it on the viewport.">Load pitch.json</button>
+      </div>
+      <input autocomplete="off" type="file" id="pitch-json-input" accept=".json,application/json" hidden>
+      </details>
+    </div>
+
+    <!-- CAMERA MOVEMENT -->
+    <div class="section" id="sec-camera">
+      <div class="section-title" data-key="camera">Custom cameras</div>
+      <div id="custom-cams" hidden></div>
+    </div>
+
+  </div>
+</div>
+
+<div id="statusbar">
+  <div id="nav-legend"></div>
+</div>
+
+<!-- Review sheet: every section as a thumbnail (export session only) -->
+<div id="venue-modal" hidden>
+  <div class="guide-card vm-card">
+    <div class="guide-header">
+      <h2>Venue map</h2>
+      <div class="review-actions">
+        <button type="button" class="hdr-btn" id="btn-vm-close" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="vm-body">
+      <div id="vm-stage">
+        <div id="vm-world"><img id="vm-top" alt=""><div id="vm-svg-wrap"></div></div>
+        <canvas id="vm-overlay"></canvas>
+      </div>
+      <div class="vm-side">
+        <div class="btn-group"><button type="button" class="btn btn-primary" id="btn-vm-load">Load SVG map</button></div>
+        <input type="file" id="vm-file" accept=".svg,image/svg+xml" hidden>
+        <div class="hint" id="vm-svg-name">No map loaded (or drop the .svg here)</div>
+        <div class="btn-group"><button type="button" class="btn" id="btn-vm-fit" title="Fit the map to the splat cameras that have the same names (move, scale, rotate, mirror, and stretch X / Y if ticked below). Cameras far from their map spot are ignored.">Auto-fit to splat cameras</button></div>
+        <div id="vm-cats" class="vm-cats" hidden></div>
+        <div class="hint" id="vm-edit-name">Editing: whole map</div>
+        <div class="btn-group"><button type="button" class="btn" id="btn-vm-cat-reset" disabled title="Put the selected category back where it is in the map file">Reset category</button></div>
+        <div class="pitch-checks"><label title="Let the auto-fit also stretch the map on X and Y separately (and skew it a little), for maps that don't match the real stadium exactly"><input autocomplete="off" type="checkbox" id="vm-fit-stretch" checked> Auto-fit may stretch X / Y</label></div>
+        <div class="field"><label for="vm-scale">Scale</label><input autocomplete="off" type="number" id="vm-scale" class="num" step="0.5"><span class="unit">%</span></div>
+        <div class="field"><label for="vm-sx" title="Stretch along the map's own X axis (hold X + wheel on the view)">Stretch X</label><input autocomplete="off" type="number" id="vm-sx" class="num" step="0.1"><span class="unit">%</span></div>
+        <div class="field"><label for="vm-sy" title="Stretch along the map's own Y axis (hold Y + wheel on the view)">Stretch Y</label><input autocomplete="off" type="number" id="vm-sy" class="num" step="0.1"><span class="unit">%</span></div>
+        <div class="field"><label for="vm-skew" title="Slant of the map's Y axis against its X axis (the auto-fit may set a little; 0 = none)">Skew</label><input autocomplete="off" type="number" id="vm-skew" class="num" step="0.1"><span class="unit">°</span></div>
+        <div class="field"><label for="vm-rot">Rotation</label><input autocomplete="off" type="number" id="vm-rot" class="num" step="0.5"><span class="unit">°</span></div>
+        <div class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="vm-flip"> Mirror the map</label></div>
+        <div class="field"><label for="vm-opacity">Map opacity</label><input autocomplete="off" type="number" id="vm-opacity" class="num" value="55" min="0" max="100" step="5"><span class="unit">%</span></div>
+        <div class="field"><label for="vm-ok-m" title="A splat camera within this distance of its map spot counts as right (green line), further is red">Close enough</label><input autocomplete="off" type="number" id="vm-ok-m" class="num" value="3" min="0.5" step="0.5"><span class="unit">m</span></div>
+        <div class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="vm-lines" checked> Lines to the map spots</label></div>
+        <div class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="vm-sec-names"> Map section names</label></div>
+        <div class="pitch-checks"><label><input autocomplete="off" type="checkbox" id="vm-all-names"> All splat camera names</label></div>
+        <div class="field"><label for="vm-cut" title="The top view leaves out everything higher than this above the field, so the roof does not cover the seats">Cut above</label><input autocomplete="off" type="number" id="vm-cut" class="num" min="1" step="1"><span class="unit">m</span></div>
+        <div class="btn-group"><button type="button" class="btn" id="btn-vm-rerender">Render top view again</button><button type="button" class="btn" id="btn-vm-view">Fit view</button></div>
+        <div class="hint" id="vm-stats"></div>
+        <div class="btn-group"><button type="button" class="btn btn-primary" id="btn-vm-place" title="The cameras come only from the map: every old camera is removed and every map section becomes a camera at its spot. A section that already has a camera keeps its height; new ones get a height from the seats. Undo placement brings the old ones back.">Place cameras from map</button></div>
+        <div class="btn-group"><button type="button" class="btn" id="btn-vm-heights" title="Work out the camera heights from the seats in the splat, only for the selected category (or the whole map). Positions stay. Ctrl+Z in Edit Cameras undoes.">Update height for whole map</button></div>
+        <div class="btn-group"><button type="button" class="btn" id="btn-vm-undo" disabled>Undo placement</button></div>
+        <div class="hint" id="vm-result"></div>
+        <canvas id="vm-profile" width="270" height="240" title="Height profile of the selected section: splat density by height above the field"></canvas>
+        <div class="hint" id="vm-profile-cap">Click a map section (orange dot) to see its height profile.</div>
+        <div class="hint">Categories (data-category): click one in the list or on the view to edit it on its own; click outside the map or "Whole map" to edit everything. Auto-fit fits the selected category.<br>Gradient box: drag an edge = stretch that side · corner = scale (Shift = free) · round knob = rotate (Shift = 5° steps) · inside = move · outside or right / middle drag = pan · wheel = zoom · Shift+wheel = scale · Ctrl+wheel = rotate · arrows = nudge · Esc close<br><span style="color:#3ad6ff">●</span> splat cameras · <span style="color:#ff9f1a">●</span> map sections</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="review-modal" hidden>
+  <div class="guide-card review-card">
+    <div class="guide-header">
+      <h2 id="review-title">Review</h2>
+      <div class="review-actions">
+        <button type="button" class="btn" id="btn-review-project" title="Download camera.json on its own (it is also inside every ZIP)">Export camera</button>
+        <button type="button" class="btn btn-primary" id="btn-review-download" title="Download the saved sections as a ZIP and end the session">Download ZIP</button>
+        <button type="button" class="hdr-btn" id="btn-close-review" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="review-hint">Click a section to go back to it, fix it and save it again with <b>R</b>.</div>
+    <div id="review-grid"></div>
+  </div>
+</div>
+
+<!-- Manual (opens from the ? button or H; on its own only on the first visit) -->
+<div id="guide-modal" hidden>
+  <div class="guide-card">
+    <div class="guide-header">
+      <h2>Seat View Studio · Manual</h2>
+      <button type="button" class="hdr-btn" id="btn-close-guide" title="Close (Esc)">✕</button>
+    </div>
+    <div class="guide-body">
+      <nav class="guide-nav">
+        <button type="button" data-page="start" class="active">Quick start</button>
+        <button type="button" data-page="move">Moving the camera</button>
+        <button type="button" data-page="export">Export session</button>
+        <button type="button" data-page="target">Target &amp; offsets</button>
+        <button type="button" data-page="pitch">Pitch layer</button>
+        <button type="button" data-page="guides">Guides</button>
+        <button type="button" data-page="keys">All shortcuts</button>
+        <button type="button" data-page="help">Troubleshooting</button>
+      </nav>
+      <div class="guide-pages">
+
+        <section data-page="start" class="active">
+          <h3>Quick start</h3>
+          <ol>
+            <li><b>Start the app</b> with <code>npm run dev</code> (or open the built <code>dist/</code> through any local web server). Opening <code>index.html</code> directly from disk does not work.</li>
+            <li><b>Load the scene.</b> Drop the COLMAP <code>sparse</code> folder and the splat <code>.ply</code> on the viewport, together or one after the other. The <b>Scene</b> panel turns green for Cameras and Splat.</li>
+            <li><b>Set the target (required).</b> Hold <span class="kbd">Shift</span>, click the pitch and drag up to raise the point. Every section will look at it. The export does not start without it.</li>
+            <li><b>Check the Output settings:</b> width (height is always half), FOV, and the height / right offsets.</li>
+            <li><b>Start export session.</b> The viewport now shows exactly the image that will be saved, starting at section 1.</li>
+            <li><b>Fast way:</b> press <b>Export all</b>. Every section is rendered with the offsets, then the <b>Review</b> sheet opens. Click any section that looks wrong, fix it and press <span class="kbd">R</span>.</li>
+            <li><b>By hand:</b> for each section, fine-tune if needed and press <span class="kbd">R</span> to save it and go to the next one. Use <span class="kbd">←</span> / <span class="kbd">→</span> to go back or skip, <span class="kbd">N</span> for the next section without an image.</li>
+            <li><b>Download ZIP</b> (in the review, or <b>Download</b> in the top bar) saves the images plus <code>camera.json</code>. Drop that ZIP again next time to get the same target and offsets back.</li>
+          </ol>
+          <p class="tip">Press <span class="kbd">H</span> or the <b>Manual</b> button in the bottom-right corner any time to open this manual again.</p>
+        </section>
+
+        <section data-page="move">
+          <h3>Moving the camera</h3>
+          <p>The camera works like a first-person game where you can fly.</p>
+          <table class="keys">
+            <tr><td><span class="kbd">W</span> <span class="kbd">S</span></td><td>Forward / back, in the direction you look</td></tr>
+            <tr><td><span class="kbd">A</span> <span class="kbd">D</span></td><td>Strafe left / right</td></tr>
+            <tr><td><span class="kbd">Space</span> or <span class="kbd">E</span></td><td>Straight up</td></tr>
+            <tr><td><span class="kbd">Q</span></td><td>Straight down</td></tr>
+            <tr><td>hold <span class="kbd">Shift</span></td><td>Fast (×4)</td></tr>
+            <tr><td>hold <span class="kbd">X</span></td><td>Slow, for precise moves (×0.2)</td></tr>
+            <tr><td>Left or right drag</td><td>Look around (the horizon stays level)</td></tr>
+            <tr><td>Middle drag</td><td>Pan sideways</td></tr>
+            <tr><td><span class="kbd">F</span></td><td>Place field: click its 4 corners (press again or <span class="kbd">Esc</span> to cancel)</td></tr>
+            <tr><td>Mouse wheel</td><td>Move forward / back along the view, like zooming a game camera (one notch = one second of flight; Shift ×4, X ×0.2)</td></tr>
+            <tr><td><span class="kbd">↑</span> <span class="kbd">↓</span></td><td>Same as W / S</td></tr>
+            <tr><td><span class="kbd">←</span> <span class="kbd">→</span></td><td>Previous / next section (they do not move the camera)</td></tr>
+          </table>
+          <h4>Speed</h4>
+          <p>The base speed is 3% of the scene size per second, so a big stadium and a small room both feel slow and controllable. The fly speed is fixed at 1.5× that base. The movement hint at the bottom shows the result in scene units per second (metres, if your COLMAP model is in metres).</p>
+          <h4>Also</h4>
+          <p><b>Double-click</b> centers the view on the point under the cursor.</p>
+        </section>
+
+        <section data-page="export">
+          <h3>Export session</h3>
+          <ul>
+            <li><b>Sections</b> are the COLMAP cameras with <code>_center</code> in the image name, in file order. The PNG for a section is named after the camera without <code>_center</code> and the extension, so <code>section_12_center.jpg</code> → <code>section_12.png</code>.</li>
+            <li><b>What is saved:</b> a full-frame equidistant fisheye, 2:1, at the Output width. The FOV spans the image width. The viewport is the export, so what you see is what you get. Overlays (section label, target stem, text) are never saved.</li>
+            <li><b>How a section is framed:</b> the camera goes to the section camera's position. It looks at the target if one is set, otherwise it keeps the COLMAP orientation. Then the <b>Right</b> offset moves it sideways along its own right direction and <b>Height</b> moves it straight up, and it re-aims at the target.</li>
+            <li><b>Manual adjustments:</b> you can also fly or look around before pressing <span class="kbd">R</span>; R saves the current view. <span class="kbd">U</span> throws away your manual move and returns to the computed section pose. Changing an offset, the FOV or the target also re-frames the section.</li>
+            <li><b>Saving again:</b> the session line says "this section saved". Press <span class="kbd">R</span> again on it to replace the image.</li>
+            <li><b>Export all</b> renders every section with its offsets, one after the other, in a few seconds. Sections you saved by hand with <span class="kbd">R</span> are kept as they are; auto-rendered ones are rendered again, so after changing an offset just press Export all again. <span class="kbd">Esc</span> or <b>Stop</b> ends it early. The top bar and side menu are locked while it runs.</li>
+            <li><b>Next unsaved</b> (<span class="kbd">N</span>) jumps to the next section without an image, wrapping around.</li>
+            <li><b>Review</b> shows every section as a thumbnail with a badge: <b>auto</b> (Export all), <b>by hand</b> (R) and <b>own offsets</b>. Missing ones are striped. Click a tile to go to that section. It also opens on its own after Export all and after saving the last section.</li>
+            <li><b>Camera file:</b> <code>camera.json</code> holds the target, width, FOV, level horizon and all offsets (global and per section). It has no camera positions, splat or images: those still come from the files you drop. It is inside every ZIP; <b>Export camera</b> (Scene panel, any time, also in the review) downloads it on its own. <b>Import camera</b> or dropping the JSON or the ZIP on the viewport restores everything, before or after loading the scene, also during a session.</li>
+            <li><b>Copy image</b> (<span class="kbd">B</span>, or the button in the bottom bar) renders the current view and puts it on the clipboard, so you can paste it into a chat or an AI tool with Ctrl+V. In a session it is exactly the export image (same size, FOV and fisheye); outside a session it is the viewport as you see it. Guides are never in it.</li>
+            <li><b>Ending:</b> <b>Download</b> downloads what is saved (plus <code>camera.json</code>) and ends the session. <b>Cancel</b> ends it and discards the images (it asks first). The width is locked while a session runs.</li>
+          </ul>
+        </section>
+
+        <section data-page="target">
+          <h3>Target &amp; offsets</h3>
+          <h4>Target</h4>
+          <ul>
+            <li><b>Required before exporting.</b> Until it is set, the Target row is orange and <b>Start export session</b> only reminds you how to set it.</li>
+            <li>Hold <span class="kbd">Shift</span>, press the left button on visible ground (there must be splats under the cursor), move the mouse up: the top of the dashed stem stays under the cursor, so the target is where you point. Release to set it.</li>
+            <li>A dashed stem shows the height while you drag. The Scene panel then shows "set" with the height.</li>
+            <li>Setting a target during a session re-aims the current section right away. <b>✕</b> next to it clears it, and sections go back to their COLMAP orientation.</li>
+          </ul>
+          <h4>Level horizon</h4>
+          <ul>
+            <li>Off (default): each section keeps the slight sideways tilt of its COLMAP camera, exactly as before. Looking around with the mouse keeps that tilt.</li>
+            <li>On: sections and <b>Focus camera</b> use a perfectly level horizon. Changing it during a session re-frames the current section.</li>
+          </ul>
+          <h4>Offsets</h4>
+          <ul>
+            <li><b>Height</b> moves the eye straight up (negative = down). <b>Right</b> moves it sideways (negative = left). <b>Forward</b> moves it level toward where the section looks (negative = back).</li>
+            <li>The step is 1% of the drawn target height, or 1% of the scene size without a target. The current step is shown under the fields.</li>
+            <li>Change them with the <b>−</b> / <b>+</b> buttons, <span class="kbd">I</span>/<span class="kbd">K</span> (height) and <span class="kbd">J</span>/<span class="kbd">L</span> (right), <span class="kbd">O</span>/<span class="kbd">;</span> (forward). Hold <span class="kbd">Shift</span> for 10 steps at once. You can also type a value.</li>
+            <li>Offsets stay the same for all following sections until you change them.</li>
+            <li><b>This section only:</b> tick it during a session to give the current section its own Height / Right / Forward. The fields turn amber and the section's dot on the mini-map is amber. All other sections keep the global offsets. Untick it to send the section back to the global ones. Own offsets are kept by section name, also in <code>camera.json</code>.</li>
+            <li><b>Use camera position</b> (<span class="kbd">P</span>): fly the camera freely to the spot you want, then press it. Height, Right and Forward are set to where the camera is now, relative to its section (the current section in a session, otherwise the nearest one), so every following section gets the same move. Only the position is taken: the camera is still aimed at the target, so where you looked does not matter.</li>
+          </ul>
+        </section>
+
+        <section data-page="pitch">
+          <h3>Pitch layer (clean pitch + goals for the AI pass)</h3>
+          <p>The splat's pitch is smeared and the goals are mostly lost. The <b>Pitch layer</b> panel draws a clean pitch from a top-down SVG, plus simple goals and corner flags, with exactly the same camera and fisheye as the splat render, and saves them as separate transparent layers next to every section image.</p>
+          <h4>Place the field (once per stadium)</h4>
+          <ol>
+            <li>Load the scene and set the target as usual. Optionally <b>Load SVG / image</b> (or drop an <code>.svg</code> on the viewport). Without one, a built-in pitch plan sized to the field is used.</li>
+            <li><b>Place field</b>, then click the 4 corners of the scanned pitch on the splat in SVG order: <b>1 top-left, 2 top-right, 3 bottom-right, 4 bottom-left</b> (1 → 2 is the SVG's top edge, usually a touchline). Drag to look around between clicks, <span class="kbd">Backspace</span> undoes a click, <span class="kbd">Esc</span> cancels. After the 4th click the field appears there with edit mode and the overlay on, and Units/m is estimated (the longer side taken as 105 m).</li>
+            <li>To fine-tune, drag the 4 corner dots onto the pitch corners of the splat. The numbers are the SVG's corners: <b>1 top-left, 2 top-right, 3 bottom-right, 4 bottom-left</b> (the dashed edge marked "SVG top" is the SVG's top edge). Drag the white diamond in the middle to move the whole field. Fly the camera around (WASD, drag) and check from several seats.</li>
+            <li>Set the <b>Height</b> of the whole field with − / + (or PgUp / PgDn) until the lines sit on the splat's lines. If the scan is tilted, select a corner and use Home / End to raise or lower just that corner, or <b>Corners on splat</b> to drop every visible corner onto the splat under it.</li>
+            <li><b>Most exact: pin the corners.</b> Select a corner (1–4) and <span class="kbd">Ctrl</span>+click the real corner of the scanned pitch, then from a seat on the other side <span class="kbd">Ctrl</span>+click the same corner again. Two seats fix it in 3D, like the seat dots, so it no longer slides when the camera moves.</li>
+            <li>Check the measured size: about 100–110 × 64–75 m (orange when outside). <b>Square up</b> turns the 4 corners into the best-fitting rectangle.</li>
+            <li><b>Save pitch.json</b>. Next time, <b>Load pitch.json</b> or drop it on the viewport: corners, plane, size, settings and the SVG come back.</li>
+          </ol>
+          <h4>Edit mode keys (M toggles edit mode)</h4>
+          <table class="keys">
+            <tr><td>Drag a dot · drag the diamond</td><td>Move one corner · move the whole field</td></tr>
+            <tr><td><span class="kbd">1</span>–<span class="kbd">4</span> · <span class="kbd">0</span></td><td>Select a corner · select the whole field</td></tr>
+            <tr><td><span class="kbd">Ctrl</span> + click</td><td>Pin the selected corner (or the nearest one) to the real corner under the cursor. Pin it again from a seat on another side: the two rays are triangulated into one exact 3D point, like the seat dots, so the corner stays put from every camera.</td></tr>
+            <tr><td><span class="kbd">←</span><span class="kbd">→</span><span class="kbd">↑</span><span class="kbd">↓</span></td><td>Move the selection 5 cm along the ground, relative to the screen (the whole field when nothing is selected)</td></tr>
+            <tr><td><span class="kbd">[</span> / <span class="kbd">]</span></td><td>Rotate the field 0.05°</td></tr>
+            <tr><td><span class="kbd">PgUp</span> / <span class="kbd">PgDn</span></td><td>Raise / lower the whole field 5 cm</td></tr>
+            <tr><td><span class="kbd">Home</span> / <span class="kbd">End</span></td><td>Raise / lower the selected corner 5 cm</td></tr>
+            <tr><td>+ <span class="kbd">Shift</span></td><td>10 × the step</td></tr>
+            <tr><td><span class="kbd">Ctrl</span>+<span class="kbd">Z</span></td><td>Undo</td></tr>
+            <tr><td><span class="kbd">Esc</span></td><td>Deselect, then leave edit mode</td></tr>
+          </table>
+          <p class="tip">In edit mode the arrow keys move the field instead of switching sections. Press <span class="kbd">M</span> to leave edit mode.</p>
+          <h4>Texture</h4>
+          <ul>
+            <li><b>SVG</b>: drawn at 4096 px on the long side, with mipmaps and anisotropic filtering, colours exactly as in the SVG (unlit). The SVG's edges are the pitch's outer line edges. If the SVG has a run-off around the lines, enter it as <b>Margin</b> (metres) so the lines still land on the corners; an aspect warning tells you when the SVG and the field don't match.</li>
+            <li><b>Goals</b> and <b>corner flags</b> are the same models as the venue map engine: posts and crossbar on the goal line (pipes twice as thick as the venue map's), a net 2 m deep whose back stands a little lower (0.85 of the goal height) with light-grey supports, and a 1.5 m flag pole with a 56 × 40 cm yellow cloth on the side away from the field, always turned to face the camera so it reads well in every render. Thicker 2 is the default.</li>
+            <li><b>Concert</b> mode: no goals or flags, a concrete floor by default, or load a PNG / JPG floor. <b>Tile</b> repeats it every N metres (0 stretches it over the field).</li>
+            <li><b>Concert stage</b>: placed automatically at one short end of the field, centred across it, 7.5% of the field length in from the end edge, with its front facing the field. <b>Size</b> sets its width (% of the field width) and depth (% of the field length). <b>Opposite end</b> is ticked by default (the stage stands at the far end, corner 2 / 3 side); untick it for the other end, untick <b>Stage</b> for none. <b>Lights</b> adds a fan of beams going up from the back towers, spots along both sides of the roof shining onto the floor beside the stage, and spots on the back truss shining forward over the stage and the floor. <b>Rails</b> puts a simple crowd barrier along all four edges of the floor. <b>Mist wall</b> hides the stadium behind the stage end of the floor: nothing of the scan behind that line is drawn (5x as wide as the floor, up to 300 m high), so the view is black there, while stands in front of the line still draw and cover it normally. <b>Mist offset</b> moves it: 0% is the floor's end edge, positive values move it back, negative values in toward the floor (% of the field length). <b>Height</b> sets the deck and roof heights in metres.</li>
+            <li><b>Units/m</b>: scene units per metre (1 when the splat is in metres). It sizes the goals and the metre readouts. <b>Place field</b> estimates it; after aligning the corners, <b>From field</b> sets it exactly from the real pitch length (105 m by default).</li>
+          </ul>
+          <h4>Bake into the render</h4>
+          <p>With <b>Bake field + goals into the render</b> on, <code>NAME.png</code> itself shows the clean field: everything inside the field + grass area below the field and up to <b>Remove</b> metres above it is taken out, over the whole field + grass area (at least <b>Clear</b>'s margin past the lines) everything up to <b>Clear</b> metres high (10 m by default) is removed too, ad boards included (floaters, smeared seat splats; with <b>Also remove big splats reaching over the pitch</b> a splat counts by its full size, so big blurry stand splats whose centre is outside go too), the field is drawn behind the splats, so stands and boards in front still cover it, and the goals and flags are drawn on top. The viewport shows the baked result, except in edit mode (<span class="kbd">M</span>), which shows the raw scan so you can align. The separate layers are still exported when that option is on.</p>
+          <h4>A field per section</h4>
+          <p>Gaussian splats look slightly different from every seat, so the best fit can differ per section. In an export session, edit the field (<span class="kbd">M</span>, drag, height, keys) and it is saved for <b>that section only</b>: <b>This section only</b> ticks itself and the review shows "own field". Other sections keep the global field (or their own). Untick <b>This section only</b> to send a section back to the global field; <b>reset all</b> clears every section's own field. Turn off <b>Edits in a session are per section</b> to change the global field during a session. Outside a session, edits always change the global field. The per-section fields are saved in <code>pitch.json</code>, and every exported layer uses its section's field.</p>
+          <h4>Grass outside the lines</h4>
+          <p><b>Grass</b> draws mowing-striped grass past the goal lines and the touchlines (metres, 0 = none), under and around the SVG, so the pitch layer covers the run-off up to the ad boards. Pick the two stripe colours and how many stripes span the pitch length (18 matches the built-in plan; 0 = plain).</p>
+          <h4>Hide splats (old goals, ad boards)</h4>
+          <ul>
+            <li><b>Hide old goals</b> puts a box over each old goal (10 m wide, 1.5 m in front of the goal line to 3 m behind it, 3.2 m high). Every splat whose centre is inside a box is not drawn: in the view, in <code>NAME.png</code> and in picking.</li>
+            <li><b>Add box</b> adds a box at the view centre, for ad boards or anything else to remove.</li>
+            <li>In edit mode, click a box's orange square to select it, drag the square to move it and the yellow side dots to resize it. Arrows move it, <span class="kbd">[</span> <span class="kbd">]</span> turn it, <span class="kbd">PgUp</span>/<span class="kbd">PgDn</span> raise or lower it, <span class="kbd">Delete</span> removes it. The Size and Bottom fields set it exactly.</li>
+            <li>Untick <b>Hide splats inside boxes</b> to compare. The boxes are saved in <code>pitch.json</code>.</li>
+          </ul>
+          <h4>Check and export</h4>
+          <ul>
+            <li><b>Overlay on splat</b> draws the pitch and goals over the render at the slider's opacity, to check that the lines sit on the splat's lines. The overlay is never in an exported image.</li>
+            <li>With <b>Export pitch + goals layers</b> on, every saved section (R or Export all) also gets, at the same size and pixel grid:
+              <code>NAME_pitch.png</code> (only the pitch, RGBA, transparent elsewhere), <code>NAME_goals.png</code> (only goals + flags, RGBA, depth-tested against each other and the pitch plane) The ZIP also holds <code>STADIUM_cameras.json</code> (every saved section's camera in one file: position, rotation, fisheye parameters, resolution, pitch frame) and <code>STADIUM_pitch.json</code>.</li>
+            <li>The layers are not depth-tested against the splat: the stands and players in front of the pitch are for the ComfyUI mask.</li>
+          </ul>
+        </section>
+        <section data-page="guides">
+          <h3>Guides</h3>
+          <p>Guides are drawn on a separate layer above the image. <b>They are never in the exported PNGs</b>, so leave them on while you work. Switch them with the <b>Show guides</b> button or <span class="kbd">G</span>. Your choice is remembered.</p>
+          <h4>Section dots &amp; names</h4>
+          <ul>
+            <li>A <b style="color:#4ecb71">green dot</b> marks every <code>_center</code> camera, with its section name next to it (the image name without <code>_center</code>).</li>
+            <li>During an export session the current section is a <b style="color:#ffd34d">yellow dot with a ring</b>. Outside a session all sections are green.</li>
+            <li><b>Click a dot or its name</b> to jump to that section. During an export session this switches the session to that section (with your offsets), like pressing ← / → several times. Outside a session ← / → also step through the sections.</li>
+            <li>When names would overlap, the nearer ones win and the others are hidden until you get closer.</li>
+          </ul>
+          <h4>Camera target</h4>
+          <ul>
+            <li>While a target is set (Shift + drag), a <b style="color:#ffd34d">yellow dot</b> labelled <b>camera target</b> marks the target point.</li>
+            <li>If the target is outside the view, a yellow arrow at the edge of the view points toward it.</li>
+          </ul>
+          <h4>Focus camera</h4>
+          <ul>
+            <li>The <b>Focus camera</b> button under the mini-map (or <span class="kbd">V</span>) turns the camera, without moving it, so it looks exactly at the target. The target then sits in the centre of the view.</li>
+            <li>Handy after flying or looking around: one click and you are aimed again. During a session it uses the same horizon as the section framing.</li>
+          </ul>
+          <h4>Mini-map (top right)</h4>
+          <ul>
+            <li>During a session it shows your progress: a <b>solid dot</b> is saved, a <b>ring</b> still needs an image, <b style="color:#f0a020">amber</b> has its own offsets.</li>
+            <li>A top-down map of all sections. The small <b style="color:#ff3b30">red dot</b> is your camera.</li>
+            <li>The map keeps the same framing while you move. If you fly outside the section area the red dot stays pinned to the edge.</li>
+          </ul>
+          <h4>Offset readout (under the map)</h4>
+          <ul>
+            <li>Shown during an export session: how far the camera is from the current section, in that section's own directions: <b>R</b> right (negative = left), <b>F</b> forward and <b>H</b> height, in the same directions as the offsets, plus the straight distance.</li>
+            <li>With only a Right offset set, you should see that value after <b>R</b> and close to 0 for F and H. <b>Use camera position</b> copies exactly these numbers into the offsets.</li>
+          </ul>
+        </section>
+
+        <section data-page="keys">
+          <h3>All shortcuts</h3>
+          <h4>Export session</h4>
+          <table class="keys">
+            <tr><td><span class="kbd">R</span></td><td>Save this section and go to the next one</td></tr>
+            <tr><td><span class="kbd">←</span></td><td>Previous section</td></tr>
+            <tr><td><span class="kbd">→</span></td><td>Next section without saving</td></tr>
+            <tr><td><span class="kbd">U</span></td><td>Reset to the section pose</td></tr>
+            <tr><td><span class="kbd">N</span></td><td>Next section without an image</td></tr>
+            <tr><td><span class="kbd">Esc</span></td><td>Stop Export all · close the review</td></tr>
+          </table>
+          <h4>Offsets (any time)</h4>
+          <table class="keys">
+            <tr><td><span class="kbd">I</span> / <span class="kbd">K</span></td><td>Height up / down by one step</td></tr>
+            <tr><td><span class="kbd">L</span> / <span class="kbd">J</span></td><td>Right / left by one step</td></tr>
+            <tr><td><span class="kbd">O</span> / <span class="kbd">;</span></td><td>Forward / back by one step</td></tr>
+            <tr><td><span class="kbd">P</span></td><td>Use camera position: set the offsets from where the camera is</td></tr>
+            <tr><td>+ <span class="kbd">Shift</span></td><td>10 steps</td></tr>
+          </table>
+          <h4>Edit Cameras (C)</h4>
+          <table class="keys">
+            <tr><td><span class="kbd">C</span></td><td>Edit Cameras on / off</td></tr>
+            <tr><td><span class="kbd">Y</span></td><td>Move cameras: give every selected camera the height of the first one selected</td></tr>
+            <tr><td>Click a dot · <span class="kbd">Shift</span> + click</td><td>Select it · add / remove it</td></tr>
+            <tr><td><span class="kbd">Shift</span> + drag on empty space</td><td>Box select (adds)</td></tr>
+            <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">A</span> · <span class="kbd">Esc</span></td><td>Select all · clear (Esc again leaves the mode)</td></tr>
+            <tr><td>Drag a selected dot</td><td>Move all selected sideways (level, along the view)</td></tr>
+            <tr><td><span class="kbd">Ctrl</span> + drag · <span class="kbd">Alt</span> + drag</td><td>Toward / away from the centre of the current view · forward / back</td></tr>
+            <tr><td><span class="kbd">Delete</span> · <span class="kbd">Ctrl</span> + <span class="kbd">Z</span></td><td>Selected back to COLMAP · undo</td></tr>
+            <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">C</span> · <span class="kbd">Ctrl</span> + <span class="kbd">V</span></td><td>Copy the selected cameras · paste them as new ones named after their section (AU5 → AU5_2)</td></tr>
+          </table>
+          <h4>Camera</h4>
+          <table class="keys">
+            <tr><td><span class="kbd">W</span><span class="kbd">A</span><span class="kbd">S</span><span class="kbd">D</span> · <span class="kbd">↑</span><span class="kbd">↓</span></td><td>Move</td></tr>
+            <tr><td><span class="kbd">Space</span>/<span class="kbd">E</span> · <span class="kbd">Q</span></td><td>Up · down</td></tr>
+            <tr><td><span class="kbd">Shift</span> · <span class="kbd">X</span></td><td>Fast · slow (hold)</td></tr>
+            <tr><td><span class="kbd">F</span></td><td>Place field</td></tr>
+            <tr><td>Wheel</td><td>Forward / back along the view</td></tr>
+            <tr><td>Drag · middle drag</td><td>Look · pan</td></tr>
+            <tr><td>Double-click</td><td>Center on the point under the cursor</td></tr>
+            <tr><td>Click a section dot / name</td><td>Jump to that section</td></tr>
+          </table>
+          <h4>General</h4>
+          <table class="keys">
+            <tr><td><span class="kbd">H</span> or <b>Manual</b></td><td>This manual</td></tr>
+            <tr><td><span class="kbd">G</span></td><td>Show / hide guides</td></tr>
+            <tr><td><span class="kbd">M</span></td><td>Pitch layer edit mode (corner dots; see Pitch layer)</td></tr>
+            <tr><td><span class="kbd">←</span> / <span class="kbd">→</span></td><td>Previous / next section (outside a session too)</td></tr>
+            <tr><td><span class="kbd">B</span></td><td>Copy image: render the view and copy it to the clipboard (paste with Ctrl+V)</td></tr>
+            <tr><td><span class="kbd">Enter</span> / <span class="kbd">Esc</span></td><td>Leave a number field so the keys work again</td></tr>
+          </table>
+        </section>
+
+        <section data-page="help">
+          <h3>Troubleshooting</h3>
+          <dl>
+            <dt>The keys do nothing</dt>
+            <dd>A number field still has the keyboard. Press <span class="kbd">Enter</span> or <span class="kbd">Esc</span>, or click the viewport.</dd>
+            <dt>"Start export session" does not start</dt>
+            <dd>It needs the cameras (with <code>_center</code> names), the splat and the target. The Scene panel shows which one is missing; the message tells you what to do.</dd>
+            <dt>"JSZip did not load"</dt>
+            <dd>The ZIP library comes from the internet (cdnjs). Connect and reload the page.</dd>
+            <dt>"No splat under the cursor" when setting the target</dt>
+            <dd>Shift-click on ground that has splats, not on the background.</dd>
+            <dt>Moving is too fast or too slow</dt>
+            <dd>Hold <span class="kbd">Shift</span> to go 4× faster, or <span class="kbd">X</span> for fine moves.</dd>
+            <dt>The point cloud and frustums are not shown</dt>
+            <dd>Normal when the cameras are loaded with the splat: only their poses are needed.</dd>
+            <dt>The page stays blank or says it cannot load</dt>
+            <dd>Serve the folder over HTTP (see Quick start). Browsers block the engine when the file is opened directly.</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
