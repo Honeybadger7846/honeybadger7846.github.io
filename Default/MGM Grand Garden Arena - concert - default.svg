@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 1017.3 938.6" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="floor">
+  <g data-section="floor_floor">
+   <path d="m205.9 588.9h377.44l24.564-29.6v-180.2l-30-32.3h-372.08z" fill="none" stroke="#C6CDD2" data-seat="floor"/>
+   <text x="405.193" y="467.981" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">FLOOR</text>
+  </g>
+ </g>
+ <g data-category="lower-bowl">
+  <g data-section="lower-bowl_27">
+   <polygon points="278.6 333.8 278.6 156.5 161.7 156.5 237.2 333.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="236.024" y="231.056" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">27</text>
+  </g>
+  <g data-section="lower-bowl_26">
+   <rect x="282.6" y="156.5" width="94.5" height="177.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="329.85" y="245.15" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">26</text>
+  </g>
+  <g data-section="lower-bowl_25">
+   <rect x="381.1" y="156.5" width="62.5" height="177.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="412.35" y="245.15" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">25</text>
+  </g>
+  <g data-section="lower-bowl_24">
+   <rect x="447.6" y="156.5" width="91.7" height="177.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="493.45" y="245.15" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">24</text>
+  </g>
+  <g data-section="lower-bowl_23">
+   <polygon points="543.3 156.5 543.3 333.8 585.5 333.8 657.7 156.5" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="585.224" y="231.526" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">23</text>
+  </g>
+  <g data-section="lower-bowl_21">
+   <polygon points="661.4 158.1 589.2 335.4 614.3 360.5 738.8 235.5" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="659.289" y="259.521" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">21</text>
+  </g>
+  <g data-section="lower-bowl_20">
+   <polygon points="741.6 238.3 617.2 363.4 639.4 385.6 815.9 312.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="717.069" y="316.086" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">20</text>
+  </g>
+  <g data-section="lower-bowl_18">
+   <polygon points="816.9 316.6 639.6 389.9 639.6 416.6 816.9 416.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="745.346" y="381.391" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">18</text>
+  </g>
+  <g data-section="lower-bowl_17">
+   <rect x="639.6" y="420.6" width="177.4" height="90" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="728.3" y="465.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">17</text>
+  </g>
+  <g data-section="lower-bowl_16">
+   <polygon points="816.9 514.6 639.6 514.6 639.6 544.3 816.9 617.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="744.593" y="551.212" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">16</text>
+  </g>
+  <g data-section="lower-bowl_14">
+   <polygon points="815.5 621.5 637.9 547.9 615.5 570.3 740.8 696.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="716.014" y="617.895" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">14</text>
+  </g>
+  <g data-section="lower-bowl_13">
+   <polygon points="738 699 612.7 573.1 588.1 597.8 661.1 775.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="658.48" y="674.451" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">13</text>
+  </g>
+  <g data-section="lower-bowl_11">
+   <polygon points="657.8 778.2 584.7 600.2 543.3 600.2 543.3 778.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="585.131" y="703.11" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">11</text>
+  </g>
+  <g data-section="lower-bowl_10">
+   <rect x="447.6" y="600.2" width="91.7" height="178" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="493.45" y="689.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">10</text>
+  </g>
+  <g data-section="lower-bowl_9">
+   <rect x="381.1" y="600.2" width="62.5" height="178" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="412.35" y="689.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">9</text>
+  </g>
+  <g data-section="lower-bowl_8">
+   <rect x="282.6" y="600.2" width="94.5" height="178" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="329.85" y="689.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">8</text>
+  </g>
+  <g data-section="lower-bowl_7">
+   <polygon points="278.6 778.2 278.6 600.2 236.6 600.2 162.1 778.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-bowl"/>
+   <text x="236.057" y="703.144" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">7</text>
+  </g>
+ </g>
+ <g data-category="upper-bowl">
+  <g data-section="upper-bowl_228">
+   <polygon points="156.6 0.5 32.1 0.5 0.7 31.9 89.1 127.1 130 86.2 194.2 86.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="97.748" y="49.8845" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">228</text>
+  </g>
+  <g data-section="upper-bowl_227">
+   <polygon points="278.6 86.2 278.6 0.5 161 0.5 198.6 86.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="228.604" y="40.6321" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">227</text>
+  </g>
+  <g data-section="upper-bowl_226">
+   <rect x="282.6" y=".5" width="94.5" height="85.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="329.85" y="43.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">226</text>
+  </g>
+  <g data-section="upper-bowl_225">
+   <rect x="381.1" y=".5" width="62.5" height="85.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="412.35" y="43.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">225</text>
+  </g>
+  <g data-section="upper-bowl_224">
+   <rect x="447.6" y=".5" width="91.7" height="85.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="493.45" y="43.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">224</text>
+  </g>
+  <g data-section="upper-bowl_223">
+   <polygon points="543.3 0.5 543.3 86.2 627 86.2 660.4 0.5" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="593.963" y="40.9742" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">223</text>
+  </g>
+  <g data-section="upper-bowl_222">
+   <polygon points="817.5 31.3 786.6 0.5 664.7 0.5 631.3 86.2 690.2 86.2 726.5 122.5" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="722.099" y="48.4975" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">222</text>
+  </g>
+  <g data-section="upper-bowl_221">
+   <polygon points="820.3 34.2 729.3 125.3 789.1 185 879.9 93.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="804.628" y="109.591" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">221</text>
+  </g>
+  <g data-section="upper-bowl_220">
+   <polygon points="882.7 96.6 791.9 187.9 852.8 248.7 943.6 157.4" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="867.75" y="172.65" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">220</text>
+  </g>
+  <g data-section="upper-bowl_219">
+   <polygon points="1016.7 277.6 1016.7 230.6 946.4 160.3 855.6 251.6 888.9 284.8 888.9 340.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="940.644" y="250.682" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">219</text>
+  </g>
+  <g data-section="upper-bowl_218">
+   <polygon points="1016.7 282.1 888.9 344.7 888.9 416.6 1016.7 416.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="959.26" y="363.418" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">218</text>
+  </g>
+  <g data-section="upper-bowl_217">
+   <rect x="888.9" y="420.6" width="127.9" height="90" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="952.85" y="465.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">217</text>
+  </g>
+  <g data-section="upper-bowl_216">
+   <polygon points="1016.7 514.6 888.9 514.6 888.9 582.9 1016.7 646.4" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="959.559" y="566.304" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">216</text>
+  </g>
+  <g data-section="upper-bowl_215">
+   <polygon points="943.5 776.4 1016.7 703.2 1016.7 650.9 888.9 587.4 888.9 648.3 851.3 685.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="939.413" y="682.058" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">215</text>
+  </g>
+  <g data-section="upper-bowl_214">
+   <polygon points="940.7 779.2 848.4 688.7 790.8 746.4 881.9 838" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="865.604" y="763.222" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">214</text>
+  </g>
+  <g data-section="upper-bowl_213">
+   <polygon points="879.1 840.8 787.9 749.2 728 809.1 819.5 900.4" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="803.587" y="824.837" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">213</text>
+  </g>
+  <g data-section="upper-bowl_212">
+   <polygon points="666.2 938.1 781.8 938.1 816.7 903.2 725.2 812 689.4 847.8 627.1 847.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="720.558" y="887.486" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">212</text>
+  </g>
+  <g data-section="upper-bowl_211">
+   <polygon points="661.8 938.1 622.7 847.8 543.3 847.8 543.3 938.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="593.419" y="895.923" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">211</text>
+  </g>
+  <g data-section="upper-bowl_210">
+   <rect x="447.6" y="847.8" width="91.7" height="90.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="493.45" y="892.95" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">210</text>
+  </g>
+  <g data-section="upper-bowl_209">
+   <rect x="381.1" y="847.8" width="62.5" height="90.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="412.35" y="892.95" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">209</text>
+  </g>
+  <g data-section="upper-bowl_208">
+   <rect x="282.6" y="847.8" width="94.5" height="90.3" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="329.85" y="892.95" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">208</text>
+  </g>
+  <g data-section="upper-bowl_207">
+   <polygon points="278.6 938.1 278.6 847.8 197.3 847.8 168.7 938.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="230.443" y="895.201" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">207</text>
+  </g>
+  <g data-section="upper-bowl_206">
+   <polygon points="35.4 938.1 164.6 938.1 193.1 847.8 130 847.8 90.9 809.3 0.5 903.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-bowl"/>
+   <text x="99.966" y="887.475" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">206</text>
+  </g>
+ </g>
+ <g>
+  <rect x="16.5" y="368" width="142.5" height="199.7" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+  <text transform="matrix(6.1232e-17 -1 1 6.1232e-17 -23.3 -13.3)" x="-481.14999" y="111.05" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="36px" text-anchor="middle">STAGE</text>
+ </g>
+</svg>

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 834.5 604.1" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="floor">
+  <g data-section="floor_floor">
+   <path d="m283.2 188.1v232.1h94 58.775 109.53c32.6 0 59.099-26.402 59.099-59.102v-113.9c0-32.6-26.499-59.102-59.099-59.102h-109.53-58.775z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="floor"/>
+   <text x="436.974" y="304.15" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">FLOOR</text>
+  </g>
+ </g>
+ <g data-category="lower-tier">
+  <g data-section="lower-tier_010">
+   <path d="m247 416.1-9.4 12.4c16.1 9.4 34.6 15 54.5 15.6l1.8-11.4c-17.1-2-33-7.9-46.9-16.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="266.539" y="430.137" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">010</text>
+  </g>
+  <g data-section="lower-tier_008">
+   <path d="m307.5 433.5c-3.3 0-6.5-0.1-9.7-0.4l-1.8 11.1h42.5v-10.6h-31z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="317.57" y="438.9" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">008</text>
+  </g>
+  <g data-section="lower-tier_007">
+   <rect x="342.6" y="433.5" width="35.6" height="10.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="360.4" y="438.8" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">007</text>
+  </g>
+  <g data-section="lower-tier_006">
+   <rect x="382.1" y="433.5" width="38.6" height="10.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="401.4" y="438.8" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">006</text>
+  </g>
+  <g data-section="lower-tier_005">
+   <rect x="424.8" y="433.5" width="35.3" height="10.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="442.45" y="438.8" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">005</text>
+  </g>
+  <g data-section="lower-tier_004">
+   <rect x="464.1" y="433.5" width="39.1" height="10.6" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="483.65" y="438.8" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">004</text>
+  </g>
+  <g data-section="lower-tier_003">
+   <path d="m523.7 433.5h-16.5v10.6h30.2c4.4 0 8.8-0.3 13.1-0.8l-2.6-12.5c-7.8 1.8-15.9 2.7-24.2 2.7z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="529.004" y="438.353" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">003</text>
+  </g>
+  <g data-section="lower-tier_002">
+   <path d="m551.8 430 2.7 12.9c14.3-2.2 27.7-7 39.8-13.9l-8-14.1c-10.5 6.8-22.1 12-34.5 15.1z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="572.424" y="429.073" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">002</text>
+  </g>
+  <g data-section="lower-tier_029">
+   <path d="m618.5 383.4 13 11.2c9.1-13.2 15.4-28.3 18.3-44.6l-14.3-5.2c-3.2 14-9.1 27-17 38.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="633.866" y="368.541" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">029</text>
+  </g>
+  <g data-section="lower-tier_027">
+   <path d="m638.6 289.6v29c0 7.6-0.8 15-2.2 22.2l14 5.1c0.7-5.2 1.1-10.6 1.1-16v-52c0-2.3-0.1-4.6-0.2-6.8l-13.9 2.3c0.8 5.4 1.2 10.7 1.2 16.2z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="644.826" y="308.146" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">027</text>
+  </g>
+  <g data-section="lower-tier_026">
+   <path d="m636.8 269.5 14.2-2.3c-1.6-16.8-6.8-32.5-14.9-46.4l-14.8 8.5c7.6 12.1 12.9 25.7 15.5 40.2z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="636.233" y="246.034" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">026</text>
+  </g>
+  <g data-section="lower-tier_023">
+   <path d="m591.1 196.7 11.9-12.1c-12.8-9-27.6-15.5-43.6-18.6l-5 12.9c13.3 3.7 25.7 9.8 36.7 17.8z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="577.552" y="181.618" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">023</text>
+  </g>
+  <g data-section="lower-tier_022">
+   <path d="m523.7 174.7c9.2 0 18.2 1.1 26.8 3.2l4.9-12.6c-5.9-0.9-11.9-1.4-18-1.4h-46.8v10.9z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="522.927" y="169.75" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">022</text>
+  </g>
+  <g data-section="lower-tier_021">
+   <rect x="420.5" y="163.9" width="66.1" height="10.9" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="453.55" y="169.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">021</text>
+  </g>
+  <g data-section="lower-tier_020">
+   <rect x="347.4" y="163.9" width="69.1" height="10.9" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="381.95" y="169.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">020</text>
+  </g>
+  <g data-section="lower-tier_019">
+   <path d="m307.5 174.7h35.9v-10.9h-48.3c-6.4 0-12.6 0.5-18.7 1.5l3.3 12.7c9-2.1 18.3-3.3 27.8-3.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="309.573" y="169.719" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">019</text>
+  </g>
+  <g data-section="lower-tier_018">
+   <path d="m275.9 179.2-3.4-13.1c-17.7 3.6-33.9 11.2-47.6 22l11.3 11.7c11.6-9.3 25-16.4 39.7-20.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="251.721" y="183.412" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">018</text>
+  </g>
+  <g data-section="lower-tier_118">
+   <path d="m271.5 162.2-15.9-73.4c-7.5 0.5-14.9 1.4-22.1 2.8l21.7 75.1c5.3-1.8 10.7-3.3 16.3-4.5z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="253.474" y="125.685" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">118</text>
+  </g>
+  <g data-section="lower-tier_119">
+   <path d="m295.1 159.9h44.7v-71.4h-73.8c-2.1 0-4.2 0.1-6.3 0.1l15.8 72.9c6.4-1.1 12.9-1.6 19.6-1.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="303.406" y="123.046" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">119</text>
+  </g>
+  <g data-section="lower-tier_120">
+   <rect x="343.8" y="88.5" width="71.4" height="71.4" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="379.5" y="124.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">120</text>
+  </g>
+  <g data-section="lower-tier_121">
+   <rect x="419.3" y="88.5" width="70.7" height="71.4" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="454.65" y="124.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">121</text>
+  </g>
+  <g data-section="lower-tier_122">
+   <path d="m537.4 159.9c6.7 0 13.2 0.6 19.6 1.6l8-73h-71v71.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="527.657" y="123.628" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">122</text>
+  </g>
+  <g data-section="lower-tier_123">
+   <path d="m585.7 170.2 30.7-74.7c-15-4.5-30.9-6.9-47.4-7l-8.1 73.7c8.6 1.8 16.9 4.5 24.8 8z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="584.168" y="125.516" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">123</text>
+  </g>
+  <g data-section="lower-tier_124">
+   <path d="m656.1 144.3 5.3-5.3c-12-13.7-27.2-24.1-44.3-30.3l-1.5-0.6-26.2 63.7c9.4 4.6 18.1 10.5 26 17.3l10-10 9.3 9.3 33.4-32.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="626.846" y="152.622" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">124</text>
+  </g>
+  <g data-section="lower-tier_125">
+   <path d="m646.6 233 83-22.5c-7.5-26.5-21.3-50.4-39.8-69.8l-62.6 60.7c8 9.3 14.6 20 19.4 31.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="677.725" y="193.761" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">125</text>
+  </g>
+  <g data-section="lower-tier_126">
+   <path d="m655.6 278v4.6h80.3v-26.9c0-14.3-1.8-28.2-5.2-41.5l-82.6 22.4c4.8 13 7.5 26.9 7.5 41.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="695.848" y="253.287" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">126</text>
+  </g>
+  <g data-section="lower-tier_127">
+   <path d="m655.6 330c0 1.3 0 2.7-0.1 4h80.4v-47.3h-80.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="695.748" y="310.351" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">127</text>
+  </g>
+  <g data-section="lower-tier_128">
+   <path d="m648.8 369.3 79.6 26.3c4.8-15.6 7.4-32.2 7.4-49.4v-8.2h-80.6c-0.6 10.9-2.9 21.4-6.4 31.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="696.212" y="360.991" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">128</text>
+  </g>
+  <g data-section="lower-tier_129">
+   <path d="m628.8 404.8 57.7 60c18.2-18.1 32.3-40.5 40.7-65.4l-79.8-26.3c-4.5 11.5-10.8 22.2-18.6 31.7z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="676.573" y="413.007" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">129</text>
+  </g>
+  <g data-section="lower-tier_101">
+   <path d="m626.2 427.6-9.1-10.4c-5.4 4.9-11.2 9.4-17.5 13.3l24.5 45.2c14.1-8.3 26.4-19.3 36.3-32.2l-24.6-25.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="628.672" y="443.03" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">101</text>
+  </g>
+  <g data-section="lower-tier_102">
+   <path d="m561.3 445.7 4.6 47.1c19.7-0.8 38.3-6.3 54.7-15.2l-24.5-45.2c-10.6 6.2-22.4 10.8-34.8 13.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="586.806" y="463.622" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">102</text>
+  </g>
+  <g data-section="lower-tier_103">
+   <path d="m537.4 448.2h-23.3v44.8h46.5 1.3l-4.6-46.5c-6.5 1.1-13.1 1.7-19.9 1.7z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="537.024" y="470.77" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">103</text>
+  </g>
+  <g data-section="lower-tier_104">
+   <rect x="464.7" y="448.2" width="45.4" height="44.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="487.4" y="470.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">104</text>
+  </g>
+  <g data-section="lower-tier_105">
+   <rect x="419.3" y="448.2" width="41.5" height="44.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="440.05" y="470.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">105</text>
+  </g>
+  <g data-section="lower-tier_106">
+   <rect x="370.1" y="448.2" width="45.1" height="44.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="392.65" y="470.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">106</text>
+  </g>
+  <g data-section="lower-tier_107">
+   <rect x="328.5" y="448.2" width="37.7" height="44.8" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="347.35" y="470.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">107</text>
+  </g>
+  <g data-section="lower-tier_108">
+   <path d="m295.1 448.2c-5.7 0-11.4-0.4-16.9-1.2v46.1h46.3v-44.8z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="301.256" y="470.555" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">108</text>
+  </g>
+  <g data-section="lower-tier_110">
+   <path d="m238.6 433.7-25.1 45.2c17.3 9 36.9 14.1 57.6 14.1h3.1v-46.7c-12.7-2.3-24.7-6.6-35.6-12.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="249.201" y="464.952" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">110</text>
+  </g>
+ </g>
+ <g data-category="upper-tier">
+  <g data-section="upper-tier_419">
+   <path d="m266 78.5h56.4v-78h-56.5c-10.2 0-20.4 0.6-30.3 1.7l8.8 77.6c7.1-0.9 14.3-1.3 21.6-1.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="281.153" y="39.0441" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">419</text>
+  </g>
+  <g data-section="upper-tier_420">
+   <rect x="326.4" y=".5" width="85.9" height="78" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="369.35" y="39.5" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">420</text>
+  </g>
+  <g data-section="upper-tier_421">
+   <rect x="416.3" y=".5" width="90.8" height="78" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="461.7" y="39.5" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">421</text>
+  </g>
+  <g data-section="upper-tier_422">
+   <path d="m568.6 78.5c7.8 0 15.6 0.5 23.2 1.5l10.5-77.3c-11.2-1.4-22.5-2.2-34-2.2h-57.1v78z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="554.176" y="39.0169" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">422</text>
+  </g>
+  <g data-section="upper-tier_423">
+   <path d="m622.8 87 24.8-74.4c-13.4-4.2-27.2-7.4-41.4-9.4l-10.5 77.4c9.3 1.4 18.3 3.5 27.1 6.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="618.697" y="43.2238" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">423</text>
+  </g>
+  <g data-section="upper-tier_424">
+   <path d="m680 118.1 49.7-63c-23.4-17.8-49.8-31.8-78.3-41.2l-24.8 74.4c19.3 6.7 37.3 16.7 53.4 29.8z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="673.184" y="66.8264" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">424</text>
+  </g>
+  <g data-section="upper-tier_425">
+   <path d="m693.8 130.6c12.8 12.8 23.3 27.1 31.5 42.5l74.8-38.2c-17.3-29.9-40.2-56.2-67.3-77.4l-49.8 63.2c3.8 3.1 7.3 6.4 10.8 9.9z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="738.022" y="119.766" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">425</text>
+  </g>
+  <g data-section="upper-tier_426">
+   <path d="m739.1 207 82.3-26c-5.2-14.9-11.6-29.2-19.2-42.7l-75 38.3c4.9 9.8 8.9 19.9 11.9 30.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="774.839" y="174.839" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">426</text>
+  </g>
+  <g data-section="upper-tier_427">
+   <path d="m745 238.3 88.6-6.2c-2.2-16.2-5.9-32-11-47.2l-82.6 26c2.5 8.9 4.1 18.1 5 27.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="789.16" y="215.888" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">427</text>
+  </g>
+  <g data-section="upper-tier_428">
+   <path d="m745.9 255.8v90.4c0 4.9-0.2 9.7-0.6 14.5l88.3 11.1c0.1-1.1 0.3-2.2 0.4-3.2v-132.5l-88.7 6.2c0.4 4.5 0.6 9 0.6 13.5z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="790.909" y="302.77" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">428</text>
+  </g>
+  <g data-section="upper-tier_429">
+   <path d="m744.9 364.7c-1.1 10.5-3.1 20.9-6 30.9l82.7 26.8c5.2-15 9-30.6 11.5-46.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="787.602" y="390.211" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">429</text>
+  </g>
+  <g data-section="upper-tier_430">
+   <path d="m722.3 434.5 68.6 49.6c12-17.9 21.9-37.4 29.4-58l-82.6-26.7c-3.8 12.2-9 24-15.4 35.1z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="771.122" y="437.549" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">430</text>
+  </g>
+  <g data-section="upper-tier_401">
+   <path d="m693.8 471.5c-3.6 3.6-7.4 7.1-11.3 10.4l53.9 62c20-16.2 37.6-35.2 52.3-56.4l-68.4-49.5c-7.4 11.9-16.3 23.2-26.5 33.5z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="733.845" y="489.247" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">401</text>
+  </g>
+  <g data-section="upper-tier_402">
+   <path d="m681.2 483c-16.2 13.4-34.3 23.7-53.7 30.5l21.9 77.4c30.7-9.8 59.1-25.1 83.9-44.6l-53.8-61.9z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="673.962" y="536.293" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">402</text>
+  </g>
+  <g data-section="upper-tier_403">
+   <path d="m593.6 521.8 7.3 79.8c15.3-1.9 30.2-5.1 44.6-9.5l-21.9-77.3c-9.7 3.2-19.7 5.5-30 7z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="616.4" y="560.108" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">403</text>
+  </g>
+  <g data-section="upper-tier_404">
+   <path d="m568.6 523.5h-58.3v80h58c9.7 0 19.3-0.5 28.8-1.6l-7.3-79.7c-7.1 0.9-14.1 1.3-21.2 1.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="551.909" y="563.866" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">404</text>
+  </g>
+  <g data-section="upper-tier_405">
+   <rect x="419.3" y="523.5" width="86.9" height="80" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="462.75" y="563.5" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">405</text>
+  </g>
+  <g data-section="upper-tier_406">
+   <rect x="330.5" y="523.5" width="84.8" height="80" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="372.9" y="563.5" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">406</text>
+  </g>
+  <g data-section="upper-tier_407">
+   <path d="m266 523.5c-7.1 0-14.1-0.4-21-1.2l-7 79.8c9.2 1 18.4 1.5 27.8 1.5h60.6v-80z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="283.91" y="563.923" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">407</text>
+  </g>
+  <g data-section="upper-tier_408">
+   <path d="m209.5 514.3-24.2 76.8c15.7 5 32 8.6 48.8 10.6l7-79.9c-10.9-1.5-21.4-4-31.6-7.5z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="216.917" y="559.988" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">408</text>
+  </g>
+ </g>
+ <g>
+  <g>
+   <path d="m153 482.6-54.9 61.6c24.6 19.8 52.8 35.5 83.3 45.7l24.2-76.9c-18.9-6.9-36.7-17.1-52.6-30.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="157.958" y="534.897" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">409</text>
+  </g>
+  <g>
+   <path d="m118.4 444.4-70.6 46.6c13.5 18.9 29.4 35.9 47.2 50.7l54.9-61.6c-3.2-2.7-6.2-5.6-9.2-8.6-8.3-8.4-15.8-17.5-22.3-27.1z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="100.568" y="491.055" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">410</text>
+  </g>
+  <g>
+   <path d="m13.1 424.4c8 22.6 19 43.9 32.4 63.3l70.7-46.7c-8.3-13-14.8-27-19.4-41.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="65.0806" y="439.305" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">411</text>
+  </g>
+  <g>
+   <path d="m0.6 373.6c2.3 16.2 6.1 31.9 11.2 47l83.8-25c-2.7-9.3-4.6-18.8-5.8-28.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="45.8439" y="389.861" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">412</text>
+  </g>
+  <g>
+   <path d="m88.7 255.8c0-3.7 0.1-7.3 0.3-10.9l-88.5-11.3v136l89-6.4c-0.5-5.6-0.8-11.3-0.8-17z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="43.6169" y="302.827" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">413</text>
+  </g>
+  <g>
+   <path d="m94.5 210.5-81.9-29.2c-5.4 15.5-9.4 31.7-11.8 48.3l88.5 11.3c0.9-10.4 2.6-20.5 5.2-30.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="45.9372" y="214.881" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">414</text>
+  </g>
+  <g>
+   <path d="m106.1 179.2-73.6-42c-7.3 12.8-13.5 26.3-18.6 40.3l81.7 29.1c2.7-9.4 6.3-18.6 10.5-27.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="59.3388" y="173.988" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">415</text>
+  </g>
+  <g>
+   <path d="m140.7 130.6c5.9-5.9 12.1-11.3 18.6-16.2l-43.3-67.7c-33.2 22.5-61.1 52.3-81.4 87l73.4 41.9c8.3-16.4 19.3-31.6 32.7-45z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="101.522" y="115.72" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">416</text>
+  </g>
+  <g>
+   <path d="m206.1 88.9-22.8-75.3c-22.8 7.4-44.3 17.9-64 30.8l43.2 67.5c13.5-9.7 28.1-17.4 43.6-23z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="166.681" y="62.6047" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">417</text>
+  </g>
+  <g>
+   <path d="m219.5 420.7-7.9 9.1-13.1-11.8-26 27c10.2 13 23 23.9 37.5 32l25.1-45.3c-5.5-3.2-10.7-6.9-15.6-11z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="204.881" y="444.523" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">111</text>
+  </g>
+  <g>
+   <path d="m185.7 374.5-78.7 23.7c8.3 25.4 22.5 48.1 41 66.5l56.6-58.8c-7.8-9.4-14.3-19.9-18.9-31.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="157.234" y="413.282" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">112</text>
+  </g>
+  <g>
+   <path d="m176.9 330v-6.2h-78.3v22.4c0 16.7 2.5 32.9 7.1 48.2l78.5-23.6c-4.7-12.7-7.3-26.5-7.3-40.8z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="137.976" y="353.852" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">113</text>
+  </g>
+  <g>
+   <path d="m176.9 278v-0.7h-78.3v42.5h78.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="137.75" y="298.55" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">114</text>
+  </g>
+  <g>
+   <path d="m183.8 238.3-79.5-25.5c-3.7 13.7-5.6 28.2-5.6 43v17.5h78.3c0.5-12.2 2.9-24 6.8-35z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="137.101" y="248.634" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">115</text>
+  </g>
+  <g>
+   <path d="m204.9 201.7-61.7-59.5c-17.4 18.8-30.5 41.5-37.9 66.7l79.9 25.7c4.8-12.1 11.5-23.1 19.7-32.9z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="155.751" y="194.425" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">116</text>
+  </g>
+  <g>
+   <path d="m233.2 105-10.4 3.5c-18.9 6.4-36.4 16.5-51.3 29.8l3.1 3.1-13.5 12.5 37.1 35.8 11.9-11.9 9.5 9.5c9.5-7.9 20.3-14.4 32-19.1z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="210.693" y="150.238" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">117</text>
+  </g>
+  <g>
+   <path d="m192.8 324.2h-11.8v5.8c0 12.6 2.1 24.8 5.9 36.2l13.7-5.7c-4.5-11.4-7.2-23.6-7.8-36.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="190.077" y="344.379" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">013</text>
+  </g>
+  <g>
+   <path d="m192.6 318.6v-28.6h-11.7v30.2h11.7c0.1-0.5 0-1 0-1.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="186.75" y="305.1" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">014</text>
+  </g>
+  <g>
+   <path d="m197.1 257.9-13.6-4.1c-1.7 7.8-2.6 15.9-2.6 24.2v8h11.8c0.3-9.7 1.8-19.1 4.4-28.1z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="188.296" y="270.517" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">015</text>
+  </g>
+  <g>
+   <path d="m216.2 220.1-12.9-9.9c-8.7 11.7-15.2 25.2-18.9 39.7l13.9 4.2c4-12.4 10.1-23.8 17.9-34z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="200.568" y="233.161" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="5.3333px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">016</text>
+  </g>
+  <g>
+   <path d="m240.4 80.3-8.8-77.6c-15.3 2-30.1 5.2-44.5 9.7l22.7 75.2c9.9-3.3 20.2-5.8 30.6-7.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+   <text x="216.715" y="43.4248" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="8px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">418</text>
+  </g>
+  <g>
+   <rect x="221.2" y="234.7" width="41.4" height="138.9" fill="none" stroke="#C6CDD2"/>
+   <text transform="matrix(6.1232e-17 -1 1 6.1232e-17 -23.8 -25.6)" x="-329.75" y="265.70001" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="22.744px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">STAGE</text>
+  </g>
+ </g>
+</svg>

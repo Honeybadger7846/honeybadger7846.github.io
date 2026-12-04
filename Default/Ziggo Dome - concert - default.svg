@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 783.31 752.32" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="floor-standing">
+  <g data-section="floor-standing_floor-standing">
+   <path d="m84.996 255.62v242.04h340.6v-242.04z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="floor-standing"/>
+   <text x="255.1671" y="378.30798" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" xml:space="preserve"><tspan x="255.1671" y="378.30798" fill="#503FA5" font-family="Proxima Nova">FLOOR STANDING</tspan></text>
+  </g>
+ </g>
+ <g data-category="lower-tier">
+  <g data-section="lower-tier_101">
+   <polygon points="36.377 220.23 69.344 220.23 69.344 183.77 74.58 183.77 74.58 126.95 0.49998 126.95 0.49998 213.64 36.377 213.64" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="37.2236" y="171.171" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">101</text>
+  </g>
+  <g data-section="lower-tier_102">
+   <polygon points="78.459 187.65 73.223 187.65 73.223 220.23 76.52 220.23 76.52 226.63 187.25 226.63 187.25 183.77 192.49 183.77 192.49 126.95 78.459 126.95" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="133.434" y="176.687" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">102</text>
+  </g>
+  <g data-section="lower-tier_103">
+   <polygon points="191.13 226.63 305.74 226.63 305.74 183.77 310.78 183.77 310.78 126.95 196.37 126.95 196.37 187.65 191.13 187.65" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="251.467" y="176.794" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">103</text>
+  </g>
+  <g data-section="lower-tier_104">
+   <polygon points="314.66 187.65 309.62 187.65 309.62 226.63 426.17 226.63 426.17 126.95 314.66 126.95" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="369.405" y="177.317" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">104</text>
+  </g>
+  <g data-section="lower-tier_105">
+   <polygon points="485.32 126.95 430.05 126.95 430.05 226.63 445.56 226.63 454.87 236.13 454.87 252.04 499.86 252.04 499.86 257.08 555.52 257.08 555.52 190.17" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="489.174" y="195.616" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">105</text>
+  </g>
+  <g data-section="lower-tier_106">
+   <polygon points="495.99 255.92 454.87 255.92 454.87 376.74 555.52 376.74 555.52 260.96 495.99 260.96" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="504.677" y="317.793" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">106</text>
+  </g>
+  <g data-section="lower-tier_107">
+   <polygon points="494.43 500.08 494.43 495.04 555.52 495.04 555.52 380.62 454.87 380.62 454.87 500.08" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="504.678" y="438.847" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">107</text>
+  </g>
+  <g data-section="lower-tier_108">
+   <polygon points="447.31 526.65 430.24 526.65 430.24 627.11 488.42 627.11 555.52 564.08 555.52 498.92 498.31 498.92 498.31 503.96 454.87 503.96 454.87 519.09" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="489.182" y="559.618" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">108</text>
+  </g>
+  <g data-section="lower-tier_109">
+   <polygon points="307.88 568.93 312.92 568.93 312.92 627.11 426.37 627.11 426.37 526.65 307.88 526.65" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="368.554" y="576.35" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">109</text>
+  </g>
+  <g data-section="lower-tier_110">
+   <polygon points="194.82 627.11 309.04 627.11 309.04 572.81 304 572.81 304 526.65 189.77 526.65 189.77 567.57 194.82 567.57" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="249.743" y="576.899" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">110</text>
+  </g>
+  <g data-section="lower-tier_111">
+   <polygon points="74.968 533.05 70.702 533.05 70.702 567.57 75.744 567.57 75.744 627.11 190.94 627.11 190.94 571.45 185.9 571.45 185.9 526.65 74.968 526.65" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="131.328" y="577.008" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">111</text>
+  </g>
+  <g data-section="lower-tier_112">
+   <polygon points="0.49998 627.11 71.865 627.11 71.865 571.45 66.823 571.45 66.823 533.05 35.989 533.05 35.989 537.13 0.49998 537.13" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="lower-tier"/>
+   <text x="35.5822" y="581.949" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">112</text>
+  </g>
+ </g>
+ <g data-category="upper-tier">
+  <g data-section="upper-tier_201">
+   <polygon points="91.84 0.49999 0.49998 0.49999 0.49998 110.46 98.24 110.46 98.24 63.918 91.84 63.918" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="47.5776" y="56.3947" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">201</text>
+  </g>
+  <g data-section="upper-tier_202">
+   <polygon points="95.719 60.039 102.12 60.039 102.12 110.46 249.5 110.46 249.5 0.49999 95.719 0.49999" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="174.045" y="54.9023" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">202</text>
+  </g>
+  <g data-section="upper-tier_203">
+   <rect x="253.38" y=".50001" width="153.4" height="109.96" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="330.081" y="55.4814" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">203</text>
+  </g>
+  <g data-section="upper-tier_204">
+   <rect x="410.66" y=".50001" width="154.56" height="109.96" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="487.938" y="55.4814" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">204</text>
+  </g>
+  <g data-section="upper-tier_205">
+   <polygon points="568.9 0.49999 568.9 110.46 650.74 110.46 661.99 121.71 742.27 44.33 703.1 0.49999" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="642.695" y="53.4584" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">205</text>
+  </g>
+  <g data-section="upper-tier_206">
+   <polygon points="744.99 47.239 664.7 124.43 673.62 133.35 673.62 218.49 782.81 218.49 782.81 89.518" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="730.621" y="146.398" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">206</text>
+  </g>
+  <g data-section="upper-tier_207">
+   <rect x="673.62" y="222.37" width="109.18" height="151.27" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="728.215" y="298.001" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">207</text>
+  </g>
+  <g data-section="upper-tier_208">
+   <rect x="673.62" y="377.52" width="109.18" height="154.37" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="728.215" y="454.703" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">208</text>
+  </g>
+  <g data-section="upper-tier_209">
+   <polygon points="782.81 661.44 782.81 535.77 673.62 535.77 673.62 619.36 667.42 626.14 675.76 634.48 672.07 637.97 744.21 705.85" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="730.479" y="607.345" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">209</text>
+  </g>
+  <g data-section="upper-tier_210">
+   <polygon points="704.46 751.82 741.69 708.76 666.45 638.17 670.13 634.48 664.9 629.05 653.46 641.85 569.29 641.85 569.29 751.82" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="642.444" y="699.268" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">210</text>
+  </g>
+  <g data-section="upper-tier_211">
+   <rect x="410.85" y="641.85" width="154.37" height="109.77" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="488.035" y="696.737" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">211</text>
+  </g>
+  <g data-section="upper-tier_212">
+   <rect x="253.58" y="641.85" width="153.4" height="109.77" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="330.275" y="696.737" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">212</text>
+  </g>
+  <g data-section="upper-tier_213">
+   <rect x="96.882" y="641.85" width="152.82" height="109.77" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="173.29" y="696.737" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">213</text>
+  </g>
+  <g data-section="upper-tier_214">
+   <rect x=".49999" y="641.85" width="92.504" height="109.77" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="46.7518" y="696.737" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">214</text>
+  </g>
+ </g>
+ <g>
+  <rect x="4.7431" y="240.52" width="56.247" height="272.42" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+  <text transform="matrix(0 -1 .99997 0 0 0)" x="-376.74826" y="35.976109" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.819px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">STAGE</text>
+ </g>
+</svg>

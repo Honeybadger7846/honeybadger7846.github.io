@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 1125.4 1090.6" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="floor">
+  <g data-section="floor_floor">
+   <rect x="197.34" y="425.79" width="438.5" height="216.52" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="floor"/>
+   <text x="416.299" y="534.826" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18px" text-anchor="middle">FLOOR</text>
+  </g>
+ </g>
+ <g data-category="main-concourse">
+  <g data-section="main-concourse_101">
+   <rect x="466.06" y="656.6" width="118.5" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="507.767" y="734.53" fill="#503FA5" font-family="Proxima Nova" font-size="18px">101</text>
+  </g>
+  <g data-section="main-concourse_102">
+   <path d="m620.36 656.6h-32.8v140h51.6c21.1 0 42.1-3.5 62-10.5l-50.5-135.8c-9.5 4.2-19.9 6.3-30.3 6.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="615.507" y="734.53" fill="#503FA5" font-family="Proxima Nova" font-size="18px">102</text>
+  </g>
+  <g data-section="main-concourse_103">
+   <path d="m791.66 718.7c-22 30.3-52.6 53.4-87.7 66.3l-50.5-136c4-1.9 7.9-4.2 11.5-6.9l69.6 82.1 30-28.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="689.347" y="728.39" fill="#503FA5" font-family="Proxima Nova" font-size="18px">103</text>
+  </g>
+  <g data-section="main-concourse_104">
+   <path d="m876.46 617.5c-2.3 46.4-21.7 90.2-54.4 123.1l-26.3-22.5-2.3-2-26.8-22.6 9.4-9-89.9-65.4c3.9-6.5 6.7-13.5 8.5-20.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="770.997" y="656.23" fill="#503FA5" font-family="Proxima Nova" font-size="18px">104</text>
+  </g>
+  <g data-section="main-concourse_105">
+   <path d="m876.66 608v-73l-179.8 0.5v44.5c0 5.1-0.5 10.2-1.5 15.3l181.2 19.2c0.1-2.1 0.1-4.3 0.1-6.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="770.997" y="574.37" fill="#503FA5" font-family="Proxima Nova" font-size="18px">105</text>
+  </g>
+  <g data-section="main-concourse_106">
+   <path d="m876.66 460c0-2.1-0.1-4.2-0.1-6.3l-181.5 17.8c1.2 5.4 1.8 10.9 1.8 16.5v44.5l179.8-0.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="770.997" y="502.99" fill="#503FA5" font-family="Proxima Nova" font-size="18px">106</text>
+  </g>
+  <g data-section="main-concourse_107">
+   <path d="m876.46 450.7-182.1 17.9c-1.8-7-4.7-13.8-8.5-20l90.2-65.5-10.2-9.8 26.7-22.8 2.3-2 26.1-22.3c33.4 33.1 53.2 77.6 55.5 124.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="770.997" y="413.46" fill="#503FA5" font-family="Proxima Nova" font-size="18px">107</text>
+  </g>
+  <g data-section="main-concourse_108">
+   <path d="m790.76 348.1-27 23.1-29.2-28-69.9 82.5c-3.6-2.6-7.4-4.8-11.4-6.7l50.5-136c34.8 12.7 65 35.4 87 65.1z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="690.617" y="347.45" fill="#503FA5" font-family="Proxima Nova" font-size="18px">108</text>
+  </g>
+  <g data-section="main-concourse_109">
+   <path d="m620.36 411.5c10.4 0 20.6 2.1 30.2 6.2l50.5-135.8c-19.9-6.9-40.7-10.4-61.8-10.4h-51.6v140z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="616.797" y="340.47" fill="#503FA5" font-family="Proxima Nova" font-size="18px">109</text>
+  </g>
+  <g data-section="main-concourse_110">
+   <rect x="466.06" y="271.5" width="118.5" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="509.99701" y="340.47" fill="#503FA5" font-family="Proxima Nova" font-size="18px" letter-spacing="-1">110</text>
+  </g>
+  <g data-section="main-concourse_111">
+   <rect x="340.96" y="271.5" width="122.1" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="389.275" y="340.468" fill="#503FA5" font-family="Proxima Nova" font-size="18px" letter-spacing="-1">111</text>
+  </g>
+  <g data-section="main-concourse_112">
+   <rect x="218.46" y="271.5" width="119.5" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="263.837" y="340.47" fill="#503FA5" font-family="Proxima Nova" font-size="18px" letter-spacing="-1">112</text>
+  </g>
+  <g data-section="main-concourse_113">
+   <path d="m215.46 411.5v-140h-53.1c-19.3 0-38.5 3-56.9 8.8l50.8 131.2z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="153.027" y="340.47" fill="#503FA5" font-family="Proxima Nova" font-size="18px" letter-spacing="-1">113</text>
+  </g>
+  <g data-section="main-concourse_120">
+   <path d="m156.06 656.6-50.8 131.1c18.5 5.9 37.7 8.9 57.1 8.8h53.1v-140z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="154.337" y="740.44" fill="#503FA5" font-family="Proxima Nova" font-size="18px">120</text>
+  </g>
+  <g data-section="main-concourse_121">
+   <rect x="218.46" y="656.6" width="119.5" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="261.577" y="736.32" fill="#503FA5" font-family="Proxima Nova" font-size="18px">121</text>
+  </g>
+  <g data-section="main-concourse_100">
+   <rect x="340.96" y="656.6" width="122.1" height="140" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="main-concourse"/>
+   <text x="385.497" y="734.53" fill="#503FA5" font-family="Proxima Nova" font-size="18px">100</text>
+  </g>
+ </g>
+ <g data-category="club-concourse">
+  <g data-section="club-concourse_200">
+   <rect x="342.46" y="847.5" width="122" height="42.8" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="386.587" y="877.01" fill="#503FA5" font-family="Proxima Nova" font-size="18px">200</text>
+  </g>
+  <g data-section="club-concourse_201">
+   <rect x="467.46" y="847.5" width="94.7" height="91.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="499.767" y="896.23" fill="#503FA5" font-family="Proxima Nova" font-size="18px">201</text>
+  </g>
+  <g data-section="club-concourse_202">
+   <path d="m620.96 847.5h-55.8v91.8h37.7c15.3 0 30.7-1 45.9-3v-90.3c-9.3 1-18.5 1.5-27.8 1.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="591.897" y="896.23" fill="#503FA5" font-family="Proxima Nova" font-size="18px">202</text>
+  </g>
+  <g data-section="club-concourse_203">
+   <path d="m737.56 876.1-21-47.3c-20.8 8.5-42.6 14.2-64.9 16.9v53.4z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="676.587" y="869.86" fill="#503FA5" font-family="Proxima Nova" font-size="18px">203</text>
+  </g>
+  <g data-section="club-concourse_204">
+   <path d="m813.56 867.8c-15.8 12.1-32.7 22.9-50.3 32.1l-15.9-38.3-10.9 4.5-17.1-38.5c19.7-8.4 38.2-19.2 55.1-32.3l25.7 35.2-8.8 6.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="753.227" y="850.45" fill="#503FA5" font-family="Proxima Nova" font-size="18px">204</text>
+  </g>
+  <g data-section="club-concourse_205">
+   <path d="m885.56 793.5c-15.2 21.3-32.8 40.8-52.4 58.2l-21.2-29.6-9.3 6.7-12.5-17.1 22.3-23.9 55.5-8.1z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="824.717" y="814.21" fill="#503FA5" font-family="Proxima Nova" font-size="18px">205</text>
+  </g>
+  <g data-section="club-concourse_210">
+   <path d="m884.26 272.7-19.3 14.8-52.5-7.7-22.3-23.9 12.6-17.2 9.2 6.6 20.9-29.2c19.1 17 36.4 35.9 51.4 56.6z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="821.967" y="265.7" fill="#503FA5" font-family="Proxima Nova" font-size="18px">210</text>
+  </g>
+  <g data-section="club-concourse_211">
+   <path d="m791.36 230.5 9 6.4-26.1 35.6c-16.9-13.1-35.4-23.9-55.1-32.2l17.3-39.2 10.8 4.5 15.7-37.7c17.6 9.2 34.4 19.9 50.2 32z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="750.90698" y="230.81" fill="#503FA5" font-family="Proxima Nova" font-size="18px">211</text>
+  </g>
+  <g data-section="club-concourse_212">
+   <path d="m651.66 168.5v53.9c22.2 2.7 44 8.3 64.7 16.8l21.1-47.7z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="674.487" y="211.24" fill="#503FA5" font-family="Proxima Nova" font-size="18px">212</text>
+  </g>
+  <g data-section="club-concourse_213">
+   <path d="m620.96 220.5c9.3 0 18.5 0.5 27.7 1.5v-90.2c-15.2-2-30.5-3-45.9-3h-37.7v91.7z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="589.387" y="184.35" fill="#503FA5" font-family="Proxima Nova" font-size="18px">213</text>
+  </g>
+  <g data-section="club-concourse_214">
+   <rect x="467.46" y="128.8" width="94.7" height="91.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="500.757" y="184.35" fill="#503FA5" font-family="Proxima Nova" font-size="18px">214</text>
+  </g>
+  <g data-section="club-concourse_215">
+   <rect x="342.46" y="162.8" width="122" height="37.1" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="386.367" y="190.25" fill="#503FA5" font-family="Proxima Nova" font-size="18px">215</text>
+  </g>
+  <g data-section="club-concourse_216">
+   <rect x="244.76" y="128.8" width="94.7" height="91.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="277.117" y="183.26" fill="#503FA5" font-family="Proxima Nova" font-size="18px">216</text>
+  </g>
+  <g data-section="club-concourse_217">
+   <path d="m180.56 220.5h61.3v-91.7h-43.1c-14.3 0-28.7 0.9-42.9 2.6v90.3c8.1-0.8 16.3-1.2 24.7-1.2z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="183.767" y="183.26" fill="#503FA5" font-family="Proxima Nova" font-size="18px">217</text>
+  </g>
+  <g data-section="club-concourse_218">
+   <path d="m67.157 191.7 20.2 46.7c21-8.3 43-13.8 65.4-16.2v-53.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="102.827" y="212.12" fill="#503FA5" font-family="Proxima Nova" font-size="18px">218</text>
+  </g>
+  <g data-section="club-concourse_227">
+   <path d="m152.76 898.9v-52.8c-22.5-2.4-44.6-7.9-65.6-16.3l-20.1 46.2z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="97.0973" y="869.08" fill="#503FA5" font-family="Proxima Nova" font-size="18px">227</text>
+  </g>
+  <g data-section="club-concourse_228">
+   <path d="m180.56 847.5c-8.3 0-16.6-0.4-24.8-1.2v90.3c14.2 1.8 28.5 2.6 42.9 2.6h43.1v-91.7z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="183.767" y="896.23" fill="#503FA5" font-family="Proxima Nova" font-size="18px">228</text>
+  </g>
+  <g data-section="club-concourse_229">
+   <rect x="244.76" y="847.5" width="94.7" height="91.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text x="277.117" y="896.23" fill="#503FA5" font-family="Proxima Nova" font-size="18px">229</text>
+  </g>
+  <g data-section="club-concourse_206">
+   <polygon points="902.46 699.5 865.16 766.6 883.26 777.1 922.06 707.9 940.46 631.6 920.86 630.6" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text transform="matrix(.3922 -.9199 .9199 .3922 912.57 719.06)" fill="#503FA5" font-family="Proxima Nova" font-size="18px">206</text>
+  </g>
+  <g data-section="club-concourse_207">
+   <rect x="924.66" y="539.3" width="18.6" height="80.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text transform="matrix(-.0038397 1 -1 -.0038397 927.14 563.8)" fill="#503FA5" font-family="Proxima Nova" font-size="18px">207</text>
+  </g>
+  <g data-section="club-concourse_208">
+   <rect x="924.66" y="448" width="18.6" height="80.7" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text transform="matrix(-.0038397 1 -1 -.0038397 927.14 469.16)" fill="#503FA5" font-family="Proxima Nova" font-size="18px">208</text>
+  </g>
+  <g data-section="club-concourse_209">
+   <polygon points="902.46 366.5 865.16 299.4 883.26 288.9 922.06 358.1 940.46 434.4 920.86 435.5" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="club-concourse"/>
+   <text transform="matrix(.3806 .9247 -.9247 .3806 899.28 350.03)" fill="#503FA5" font-family="Proxima Nova" font-size="18px">209</text>
+  </g>
+ </g>
+ <g data-category="upper-concourse">
+  <g data-section="upper-concourse_400">
+   <rect x="340.76" y="979.8" width="121.3" height="110.3" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="384.307" y="1044.8" fill="#503FA5" font-family="Proxima Nova" font-size="18px">400</text>
+  </g>
+  <g data-section="upper-concourse_402">
+   <rect x="465.06" y="979.8" width="94.5" height="110.3" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="497.227" y="1044.8" fill="#503FA5" font-family="Proxima Nova" font-size="18px">402</text>
+  </g>
+  <g data-section="upper-concourse_402">
+   <path d="m622.56 979.8h-60.1v110.3h72.4c11 0 21.8-0.4 32.6-1.1l-10.8-110.7c-11.3 1-22.6 1.5-34.1 1.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="598.397" y="1044.8" fill="#503FA5" font-family="Proxima Nova" font-size="18px">402</text>
+  </g>
+  <g data-section="upper-concourse_403">
+   <path d="m659.66 978.1 10.8 110.8c45.9-3.3 91.1-13.1 134.2-29l-42.7-105.3c-32.9 12.4-67.3 20.3-102.3 23.5z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="713.797" y="1031.5" fill="#503FA5" font-family="Proxima Nova" font-size="18px">403</text>
+  </g>
+  <g data-section="upper-concourse_404">
+   <path d="m776.96 948.6c-4 1.7-8.1 3.3-12.1 4.9l42.7 105.3c40.3-15.2 78.3-35.6 113.2-60.7l-68.1-91.8c-23.6 16.9-49 31.1-75.7 42.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="825.367" y="989.7" fill="#503FA5" font-family="Proxima Nova" font-size="18px">404</text>
+  </g>
+  <g data-section="upper-concourse_405">
+   <path d="m902.96 863.7c-14.9 14.9-30.9 28.5-47.9 40.9l68.1 91.8c32.9-24 62.8-52 88.803-83.4l-84.703-75.9c-7.7 9.2-15.8 18-24.3 26.6z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="918.487" y="922.38" fill="#503FA5" font-family="Proxima Nova" font-size="18px">405</text>
+  </g>
+  <g data-section="upper-concourse_406">
+   <path d="m929.16 834.8 84.703 75.8c30.1-36.6 54.7-77.4 73-121.1l-103.1-42.5c-14.3 31.6-32.6 61.1-54.6 87.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="990.957" y="832.78" fill="#503FA5" font-family="Proxima Nova" font-size="18px">406</text>
+  </g>
+  <g data-section="upper-concourse_407">
+   <path d="m987.96 737.6c-1 2.2-2 4.5-2.9 6.7l103 42.4c17.9-43.5 29.5-89.4 34.2-136.2l-107.1-11.3c-4.7 33.9-13.9 67-27.203 98.4z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="1041.76" y="713.77" fill="#503FA5" font-family="Proxima Nova" font-size="18px">407</text>
+  </g>
+  <g data-section="upper-concourse_408">
+   <path d="m1019.1 583.3c0 17.7-1.2 35.4-3.5 53l107 11.3c1.5-15.6 2.3-31.5 2.3-47.5v-64h-105.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="1055.96" y="593.43" fill="#503FA5" font-family="Proxima Nova" font-size="18px">408</text>
+  </g>
+  <g data-section="upper-concourse_409">
+   <path d="m1019.1 484.8v48.4h105.8v-65.2c0-14.2-0.6-28.3-1.8-42.3l-106.8 11.3c1.9 15.8 2.8 31.8 2.8 47.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="1055.96" y="487.42" fill="#503FA5" font-family="Proxima Nova" font-size="18px">409</text>
+  </g>
+  <g data-section="upper-concourse_410">
+   <path d="m987.96 330.5c14.003 33.1 23.403 67.9 27.903 103.5l106.9-11.3c-4.3-47-15.4-93.1-32.9-136.9l-102.9 42.4c0.3 0.7 0.7 1.5 1 2.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="1044.46" y="371.09" fill="#503FA5" font-family="Proxima Nova" font-size="18px">410</text>
+  </g>
+  <g data-section="upper-concourse_411">
+   <path d="m985.76 325.4 103-42.4c-18-44.2-42.4-85.5-72.4-122.6l-84.803 75.9c22 27.2 40.2 57.2 54.2 89.1z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="995.157" y="254.02" fill="#503FA5" font-family="Proxima Nova" font-size="18px">411</text>
+  </g>
+  <g data-section="upper-concourse_412">
+   <path d="m902.96 204.4c9.5 9.4 18.4 19.3 26.8 29.6l84.703-75.9c-26.003-31.8-55.803-60.2-88.803-84.6l-68.1 91.8c16.1 11.9 31.3 25 45.4 39.1z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="920.997" y="162.59" fill="#503FA5" font-family="Proxima Nova" font-size="18px">412</text>
+  </g>
+  <g data-section="upper-concourse_413">
+   <path d="m776.96 119.5c27.7 11.7 53.9 26.5 78.2 44.2l68.1-91.8c-35.1-25.7-73.4-46.5-113.9-62l-42.7 105.4c3.4 1.4 6.9 2.7 10.3 4.2z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="824.907" y="91.49" fill="#503FA5" font-family="Proxima Nova" font-size="18px">413</text>
+  </g>
+  <g data-section="upper-concourse_414">
+   <path d="m763.86 114.2 34.7-85.7c-41.8-14.8-85.5-23.8-129.8-26.9l-8.6 88.4c35.5 3.4 70.4 11.5 103.7 24.2z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="709.247" y="63.558" fill="#503FA5" font-family="Proxima Nova" font-size="18px">414</text>
+  </g>
+  <g data-section="upper-concourse_415">
+   <path d="m622.56 88.3c11.6 0 23.1 0.5 34.6 1.5l8.6-88.3c-10.2-0.7-20.5-1-30.9-1h-72.4v87.8z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="595.417" y="48.968" fill="#503FA5" font-family="Proxima Nova" font-size="18px">415</text>
+  </g>
+  <g data-section="upper-concourse_416">
+   <rect x="465.06" y=".5" width="94.5" height="87.8" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="497.227" y="48.968" fill="#503FA5" font-family="Proxima Nova" font-size="18px">416</text>
+  </g>
+  <g data-section="upper-concourse_417">
+   <rect x="340.76" y=".5" width="121.3" height="87.8" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="381.317" y="48.968" fill="#503FA5" font-family="Proxima Nova" font-size="18px">417</text>
+  </g>
+  <g data-section="upper-concourse_418">
+   <rect x="243.26" y=".5" width="94.5" height="87.8" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="275.497" y="48.968" fill="#503FA5" font-family="Proxima Nova" font-size="18px">418</text>
+  </g>
+  <g data-section="upper-concourse_419">
+   <path d="m191.66 88.3h48.6v-87.8h-70.1c-11.2 0-22.2 0.4-33.2 1.1l8.7 89.3c15.3-1.7 30.6-2.6 46-2.6z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="175.167" y="48.968" fill="#503FA5" font-family="Proxima Nova" font-size="18px">419</text>
+  </g>
+  <g data-section="upper-concourse_420">
+   <path d="m134.06 1.8c-43.5 3.2-86.3 12.2-127.3 26.7l36 88.8c32-13 65.7-21.8 100-26z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="65.8723" y="61.848" fill="#503FA5" font-family="Proxima Nova" font-size="18px">420</text>
+  </g>
+  <g data-section="upper-concourse_431">
+   <path d="m44.557 951.6-43.9 108.4c42.4 15.6 86.7 25.3 131.7 28.7l10.9-111.8c-33.9-4.1-67.1-12.6-98.7-25.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="68.2823" y="1029" fill="#503FA5" font-family="Proxima Nova" font-size="18px">431</text>
+  </g>
+  <g data-section="upper-concourse_432">
+   <path d="m191.66 979.8c-15.2 0-30.4-0.9-45.5-2.6l-10.9 111.7c11.5 0.8 23.2 1.2 34.9 1.2h70.1v-110.3z" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="175.137" y="1042.1" fill="#503FA5" font-family="Proxima Nova" font-size="18px">432</text>
+  </g>
+  <g data-section="upper-concourse_433">
+   <rect x="243.26" y="979.8" width="94.5" height="110.3" fill="none" stroke="#C6CDD2" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-concourse"/>
+   <text x="275.497" y="1042.1" fill="#503FA5" font-family="Proxima Nova" font-size="18px">433</text>
+  </g>
+ </g>
+ <g>
+  <path d="m171.31 521.42h-2e-3v-77.131h-56.957l-56.96-2e-3v179.53h113.92v-79.572z" fill="none" stroke="#C6CDD2" stroke-width="1px"/>
+  <text transform="matrix(6.1232e-17 -1 1 6.1232e-17 -11.143 -18.5)" x="-552.33459" y="126.66005" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.503px" text-anchor="middle">STAGE</text>
+ </g>
+</svg>

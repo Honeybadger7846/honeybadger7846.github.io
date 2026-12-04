@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 1195.5 870.84" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="floor">
+  <g data-section="floor_floor">
+   <path d="m136.78 274.71v149.05 25.004 149.05h683.8l52.363-124.05v-25.002-10.502h-286.71v39.627h-112.74v-83.254h112.74v39.627h286.71v-10.502-25.002l-52.363-124.05z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="floor"/>
+   <text x="302.852" y="436.265" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">FLOOR</tspan></text>
+  </g>
+ </g>
+ <g data-category="upper-tier">
+  <g data-section="upper-tier_12">
+   <path d="m93.158 614.94v244.48h211.63v-104.9h-51.745v-139.58z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="185.998" y="745.692" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">12</tspan></text>
+  </g>
+  <g data-section="upper-tier_11">
+   <path d="m257.06 614.95v135.57h51.725 0.019v108.9h208.02v-244.47z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="397.064" y="730.586" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">11</tspan></text>
+  </g>
+  <g data-section="upper-tier_10">
+   <path d="m520.82 614.95v244.47h206.62v-104.19h-54.445v-140.29z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="610.573" y="746.467" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">10</tspan></text>
+  </g>
+  <g data-section="upper-tier_9">
+   <path d="m677.02 614.96v136.28h54.426 0.019v108.19l184.16 0.016-39.993-86.682-2.423-5.211-7.135-14.683-27.164-0.307v-137.6z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="781.443" y="737.914" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">9</tspan></text>
+  </g>
+  <g data-section="upper-tier_8">
+   <path d="m870.96 517.31-9.427 19.99 67.814 50.234-28.973 28.254 17.705 16.416-24.545 23.227 53.26 49.09-68.996 63.402 1.699 3.684 45.766 98.392 173.49-162.17-38.06-26.679-70.019-49.09 23.489-37.545z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="967.012" y="701.852" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">8</tspan></text>
+  </g>
+  <g data-section="upper-tier_7">
+   <path d="m1060.6 437.13-48.27 6e-3 -35.81 8e-3v60.072l-86.15-20.773-17.609 37.242 147.15 79.348-23.739 37.943 105.26 73.783 60.01-97.847 32.37-112.33-133.22-13.913v-4e-3l-0.01-2e-3z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="1054.77" y="553.047" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">7</tspan></text>
+  </g>
+  <g data-section="upper-tier_6">
+   <path d="m1162.4 268.59-124.9 48.414-0.01-8e-3v2e-3l-20.97-31.476-93.98 45.519-51.203 24.809 19.959 36.328 85.295-20.471-0.041 61.428 47.55-4e-3 40.52-0.01v6e-3h0.01l-0.02 43.933 129.83 13.555 0.61-110.01z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="1072.94" y="378.164" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">6</tspan></text>
+  </g>
+  <g data-section="upper-tier_5">
+   <path d="m921.26 5.1524-47.422 104.22 68.864 63.637-54.129 50.238 28.127 23.961-18.168 15.44 26.779 24.459-67.725 45.127 11.698 20.121 45.322-21.953 103.22-50.008 0.01 0.01v-2e-3l21.1 31.709 121.68-47.164-61.45-95.596z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="994.128" y="192.815" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">5</tspan></text>
+  </g>
+  <g data-section="upper-tier_4">
+   <path d="m732.34 0.50401v123.68h-0.019-53.569v133.53h160.13v-137.61h25.682l4.433-9.744-0.01-0.01 49.967-109.84z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="784.283" y="127.703" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">4</tspan></text>
+  </g>
+  <g data-section="upper-tier_3">
+   <path d="m520.6 0.50401v257.22h154.13v-137.54h53.588v-119.68z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="612.126" y="119.537" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">3</tspan></text>
+  </g>
+  <g data-section="upper-tier_2">
+   <path d="m308.42 0.50401v124.21h-0.019-52.207v133.01h260.41v-257.22z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="397.558" y="136.244" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">2</tspan></text>
+  </g>
+  <g data-section="upper-tier_1">
+   <path d="m92.828 0.50401 0.125 257.22 159.22 6e-3v-137.02h52.227v-120.21z" fill="none" stroke="#C6CDD2" stroke-width="1px" data-seat="upper-tier"/>
+   <text x="186.584" y="120" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="29.85px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">1</tspan></text>
+  </g>
+ </g>
+ <g>
+  <g>
+   <path d="m477.5 398.64v75.254h104.74v-75.254z" fill="none" stroke="#C6CDD2" stroke-width="1px"/>
+   <text x="529.871" y="436.265" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="27.15px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">MIX</tspan></text>
+  </g>
+  <g>
+   <rect x=".49996" y="333.52" width="99.066" height="208.98" fill="none" stroke="#C6CDD2"/>
+   <text transform="matrix(6.1232e-17 -1 1 6.1232e-17 -10.822 0)" x="-437.66812" y="62.69529" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="43.302px" text-align="center" text-anchor="middle"><tspan dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" text-align="center" text-anchor="middle">STAGE</tspan></text>
+  </g>
+ </g>
+</svg>

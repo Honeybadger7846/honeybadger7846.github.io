@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 1275.5 518.7" xmlns="http://www.w3.org/2000/svg">
+ <g data-category="pista">
+  <g data-section="pista_pista">
+   <path d="m0.5 130.01v388.18h1077.8v-388.18h-170z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="pista"/>
+   <text x="539.4" y="324.1" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">PISTA</text>
+  </g>
+ </g>
+ <g data-category="blocks">
+  <g data-section="blocks_13">
+   <rect x="1193.2" y=".5" width="81.8" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="1234.1" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">13</text>
+  </g>
+  <g data-section="blocks_12">
+   <rect x="1094.1" y=".5" width="95.1" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="1141.65" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">12</text>
+  </g>
+  <g data-section="blocks_11">
+   <rect x="993.8" y=".5" width="96.3" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="1041.95" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">11</text>
+  </g>
+  <g data-section="blocks_10">
+   <rect x="894" y="31.6" width="95.8" height="27.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="941.9" y="45.15" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">10</text>
+  </g>
+  <g data-section="blocks_9">
+   <rect x="794.3" y=".5" width="95.7" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="842.15" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">9</text>
+  </g>
+  <g data-section="blocks_8">
+   <rect x="690.5" y=".5" width="99.8" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="740.4" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">8</text>
+  </g>
+  <g data-section="blocks_7">
+   <rect x="584.8" y=".5" width="101.7" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="635.65" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">7</text>
+  </g>
+  <g data-section="blocks_6">
+   <rect x="485" y=".5" width="95.8" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="532.9" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">6</text>
+  </g>
+  <g data-section="blocks_5">
+   <rect x="385.8" y=".5" width="95.2" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="433.4" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">5</text>
+  </g>
+  <g data-section="blocks_4">
+   <rect x="285.5" y=".5" width="96.3" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="333.65" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">4</text>
+  </g>
+  <g data-section="blocks_3">
+   <rect x="185.1" y=".5" width="96.4" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="233.3" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">3</text>
+  </g>
+  <g data-section="blocks_2">
+   <rect x="86.301" y=".5" width="94.8" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="133.701" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">2</text>
+  </g>
+  <g data-section="blocks_1">
+   <rect x=".5008" y=".5" width="81.8" height="58.2" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="41.4008" y="29.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">1</text>
+  </g>
+  <g data-section="blocks_amr">
+   <rect x="894" y=".5" width="45.9" height="27.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="916.95" y="14.05" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">AMR</text>
+  </g>
+  <g data-section="blocks_mr">
+   <rect x="943.9" y=".5" width="45.9" height="27.1" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="blocks"/>
+   <text x="966.85" y="14.05" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="14px" text-anchor="middle">MR</text>
+  </g>
+ </g>
+ <g>
+  <rect x="1088.3" y="130.01" width="186.7" height="388.19" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+  <text transform="rotate(90)" x="324.105" y="-1181.65" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="24px" text-anchor="middle">ESCENARIO</text>
+ </g>
+</svg>

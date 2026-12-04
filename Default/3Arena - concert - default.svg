@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 810.1 446.5" style="enable-background:new 0 0 810.1 446.5;" xml:space="preserve">
+<g data-category="floor-standing">
+	<g data-section="floor-standing_floor-standing">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="153.2,420.6 211.2,310.6     297.2,252.6 408.7,233.1 521.7,255.1 604.9,324.9 659.7,424.1 405.3,398.3   " data-seat="floor-standing"></polygon>
+		<text transform="matrix(1 0 0 1 344.6877 332.8109)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">FLOOR STANDING</text>
+	</g>
+</g>
+<g data-category="lower-tier">
+	<g data-section="lower-tier_a">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="723.1,320.1 657.1,352.3     672.1,383.5 739.3,353.8   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 693.3727 358.2454)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">A</text>
+	</g>
+	<g data-section="lower-tier_a">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="699.3,270.7 637.7,312     654.9,347.8 720.9,315.6   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 675.8996 317.2881)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">A</text>
+	</g>
+	<g data-section="lower-tier_a">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="657.8,226.5 605.9,278.4     634.9,308 696.9,266.4   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 646.2087 273.2806)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">A</text>
+	</g>
+	<g data-section="lower-tier_b">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="598.5,166 557.4,228.9     602.4,274.9 654.3,223   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 600.9494 227.5374)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">B</text>
+	</g>
+	<g data-section="lower-tier_b">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="594.7,162.2 550.3,147.2     523.8,215.7 553.5,225.7 594.9,162.4   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 551.0871 193.6007)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">B</text>
+	</g>
+	<g data-section="lower-tier_c">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="494.8,128.4 492.7,128.4     484.2,202.3 519.1,214.1 545.6,145.6   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 506.3489 177.4143)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">C</text>
+	</g>
+	<g data-section="lower-tier_c">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="450.2,128.4 450.2,201.8     479.2,201.8 487.6,128.4   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 463.237 171.4143)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">C</text>
+	</g>
+	<g data-section="lower-tier_d">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="405.2,128.4 405.2,145.6     405.2,201.8 445.2,201.8 445.2,128.4   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 420.8465 171.4143)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">D</text>
+	</g>
+	<g data-section="lower-tier_d">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="400.2,128.4 361.2,128.4     361.2,201.8 400.2,201.8 400.2,145.6   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 376.3437 171.4143)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">D</text>
+	</g>
+	<g data-section="lower-tier_e">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="327.2,128.4 309.2,134.1     326.9,205.5 338.4,201.8 356.2,201.8 356.2,128.4   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 333.7317 170.9413)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">E</text>
+	</g>
+	<g data-section="lower-tier_e">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="262.8,148.6 286.3,218.2     322.1,207 304.4,135.6   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 289.5976 182.4665)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">E</text>
+	</g>
+	<g data-section="lower-tier_e">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="213.1,164.2 251.2,229.2     281.5,219.7 258.1,150.1   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 248.3498 193.2021)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">E</text>
+	</g>
+	<g data-section="lower-tier_f">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="153.1,224.5 205.7,275.7     247.4,232.6 208.9,166.9   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 198.3564 230.2935)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">F</text>
+	</g>
+	<g data-section="lower-tier_g">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="112.8,266.2 174,308.5     202.2,279.3 149.6,228.1   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 154.4836 275.3439)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">G</text>
+	</g>
+	<g data-section="lower-tier_g">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="85.8,318.8 151.8,351 171,312.6     110,270.3   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 124.3271 317.7407)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">G</text>
+	</g>
+	<g data-section="lower-tier_g">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="66.8,356.7 134.7,386.1     149.5,355.5 83.6,323.3   " data-seat="lower-tier"></polygon>
+		<text transform="matrix(1 0 0 1 104.7292 360.7781)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">G</text>
+	</g>
+</g>
+<g data-category="upper-tier">
+	<g data-section="upper-tier_p">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="58.9,328.7 76.5,291.8     12.7,266.2 12.7,312.2   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 35.3664 305.998)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">P</text>
+	</g>
+	<g data-section="upper-tier_p">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="12.7,202.4 12.7,260.8     78.6,287.2 97.7,247.1 98.4,246.5 16.4,194.6   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 45.4955 252.2002)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">P</text>
+	</g>
+	<g data-section="upper-tier_p">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="139,206.5 72.3,137.5 18.7,190.2     102,242.9   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 76.9485 197.2886)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">P</text>
+	</g>
+	<g data-section="upper-tier_p">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="175.6,170.5 108.1,102.2     75.8,134 142.5,203   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 121.266 157.9465)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">P</text>
+	</g>
+	<g data-section="upper-tier_n">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="198,148.5 147.9,63.1 111.7,98.7     179.2,167   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 151.9184 121.0647)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">N</text>
+	</g>
+	<g data-section="upper-tier_n">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="198.8,139.9 201.7,144.8     202.4,144.2 242.9,132 210.7,41.5 152,59.1 151.6,59.5   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 197.9903 96.9527)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">N</text>
+	</g>
+	<g data-section="upper-tier_m">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="279.1,121.2 251.3,29.3 215.5,40     247.7,130.6   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 242.4643 85.3443)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">M</text>
+	</g>
+	<g data-section="upper-tier_m">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="312.5,111.2 297.9,15.4     256.1,27.9 283.9,119.8   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 283.4179 73.3443)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">M</text>
+	</g>
+	<g data-section="upper-tier_m">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="317.7,109.6 345,109.6     344.3,13.6 303.6,13.6 302.7,13.9 317.4,109.7   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 323.0273 67.926)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">M</text>
+	</g>
+	<g data-section="upper-tier_l">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="400.2,109.6 400.2,13.6     349.3,13.6 350,109.6   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 372.1444 67.9356)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">L</text>
+	</g>
+	<g data-section="upper-tier_l">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="462,109.6 461.3,13.6 405.2,13.6     405.2,109.6   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 431.2237 67.9356)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">L</text>
+	</g>
+	<g data-section="upper-tier_j">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="603.1,141.8 657.5,58.8     601.6,40.1 566.2,129.5   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 604.0132 97.1677)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">J</text>
+	</g>
+	<g data-section="upper-tier_j">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="608,143.5 630.5,166.4     696.7,96.8 661.8,61.3   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 648.4616 118.984)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">J</text>
+	</g>
+	<g data-section="upper-tier_h">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="665,201.5 734,134.7 700.2,100.3     634,169.9   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 678.6841 156.6007)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">H</text>
+	</g>
+	<g data-section="upper-tier_h">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="789.7,191.4 737.5,138.2     668.5,205 710.6,247.9 732.2,291.1 796.7,258.5 795.9,203.7   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 740.9472 219.0488)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">H</text>
+	</g>
+	<g data-section="upper-tier_h">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="734.5,295.5 752.1,330.9     797.4,309.9 796.8,264.1   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 766.517 306.7435)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">H</text>
+	</g>
+	<g data-section="upper-tier_k">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="596.9,38.5 576.8,31.8     576.8,31.8 560.9,26.5 530.8,117.6 540.3,120.8 540.3,120.8 540.4,120.9 542.1,121.4 542.1,121.4 561.4,127.9   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 558.1613 84.135)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">K</text>
+	</g>
+	<g data-section="upper-tier_k">
+		<polygon style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" points="522.5,13.6 514.5,13.6     511.3,13.6 466.3,13.6 467,109.6 502.2,109.6 526,116.1 556.1,24.9   " data-seat="upper-tier"></polygon>
+		<text transform="matrix(1 0 0 1 499.7919 67.9356)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">K</text>
+	</g>
+</g>
+<g>
+	<rect x="367.7" y="410.1" style="fill:none;stroke:#C6CDD2;stroke-linejoin:round;stroke-miterlimit:10;" width="74" height="24"></rect>
+	<text transform="matrix(1 0 0 1 381.4516 427.8493)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:15px;">STAGE</text>
+</g>
+</svg>

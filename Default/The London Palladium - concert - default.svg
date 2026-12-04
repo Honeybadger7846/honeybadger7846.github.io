@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 502.7 287.1" style="enable-background:new 0 0 502.7 287.1;" xml:space="preserve">
+<g data-category="stalls"><g data-section="stalls_stalls">
+	<path style="fill:none;stroke:#C6CDD2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="M246.7,18.6l-95,4   L44.8,57.8l1.3,3.3c20.8,54.3,20.3,113.8-1.3,167.7l107,35.3l94.9,4C270.5,186.4,270.5,100.4,246.7,18.6z" data-seat="stalls"></path>
+	<text transform="matrix(1 0 0 1 144.6162 146.96)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:12px;">STALLS</text>
+</g></g>
+<g data-category="royal-circle"><g data-section="royal-circle_royal-circle">
+	<path style="fill:none;stroke:#C6CDD2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="M356.6,14l-106.8,4.5   c23.7,81.9,23.6,167.9-0.1,249.8l106.8,4.5C382.2,188.1,382.2,98.7,356.6,14z" data-seat="royal-circle"></path>
+	<text transform="matrix(1 0 0 1 282.6205 147.116)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:12px;">ROYAL CIRCLE</text>
+</g></g>
+<g data-category="grand-circle"><g data-section="grand-circle_grand-circle">
+	<path style="fill:none;stroke:#C6CDD2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="M359.6,272.9   l114.8,4.8l7.2-30.3c15.9-66.5,16.2-135.8,0.9-202.5l-8.2-35.8l-114.6,4.8C385.2,98.7,385.2,188.1,359.6,272.9z" data-seat="grand-circle"></path>
+	<text transform="matrix(1 0 0 1 394.1685 146.9599)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:12px;">GRAND CIRCLE</text>
+</g></g>
+<g>
+	<path style="fill:none;stroke:#C6CDD2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="M43.3,62.2l-1.5-3.9   H12.2v170.2h29.5C63.3,175.1,63.9,116,43.3,62.2z"></path>
+	
+		<text transform="matrix(6.123234e-17 1 -1 6.123234e-17 28.0968 115.5501)" style="fill:#503FA5; font-family:'proxima-nova'; font-size:18px;">STAGE</text>
+</g>
+</svg>

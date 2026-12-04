@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 835.57 362.2" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <path d="m35.7 56.2h-35.2v250.6h35.5c23.5-82.1 23.4-172.7-0.3-250.6z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px"/>
+  <text transform="matrix(6.1232e-17 -1 1 6.1232e-17 -89.425 -303.94)" x="-485.61499" y="107.6" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="25.576px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="-485.61499" y="107.6" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">STAGE</tspan></text>
+ </g>
+ <g data-category="stalls-standing">
+  <g data-section="stalls-standing_stalls-standing">
+   <path d="m279.2 13-4.1-12.5h-131.9l-97 55.6c11.6 39.2 17.4 81.5 17.4 124.3 0 42.5-5.7 85.5-17.2 126.4h0.3l96 54.8h132.8l0.5-1.4c39.2-112.2 40.3-234.2 3.2-347.2z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="stalls-standing"/>
+   <text x="185.875" y="180.696" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="185.875" y="180.696" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">STALLS STANDING</tspan></text>
+  </g>
+ </g>
+ <g data-category="dress-circle">
+  <g data-section="dress-circle_dress-circle">
+   <path d="m525.1 14.3-6.3-13.8h-69.4l-25 25h-124.8v29.2h79.8l8 21.7c25 67.4 30.4 153.8-11.7 233.4h-76.1v28.6h130.7l21.2 23.3h66.7l9.6-22.1c45.2-104 44.2-222.1-2.7-325.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="dress-circle"/>
+   <text transform="matrix(6.1232e-17 1 -1 6.1232e-17 -89.425 -303.94)" x="486.44" y="-569.27808" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="486.44" y="-569.27808" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">DRESS CIRCLE</tspan></text>
+  </g>
+ </g>
+ <g data-category="upper-circle">
+  <g data-section="upper-circle_upper-circle">
+   <path d="m749 313.9c31.8-84 32-176.7 0.5-260.9l-7.9-21.2-69.4-31.2h-127v30.3h98.9l17.1 27.7c46.3 74.8 45.6 169.6-2 243.7l-15.4 24h-98.7v35.3h142l61-45.4z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="upper-circle"/>
+   <text transform="matrix(6.1232e-17 1 -1 6.1232e-17 -89.425 -303.94)" x="487.41901" y="-822.83752" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="487.41901" y="-822.83752" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">UPPER CIRCLE</tspan></text>
+  </g>
+ </g>
+ <g data-category="gallery">
+  <g data-section="gallery_gallery">
+   <path d="m756.3 340.4-7.9 21.2h53v0c44.9-116.2 44.9-244.9 0-361v0h-52.5l5.3 13.5c40.8 104.7 41.6 220.9 2.1 326.3z" fill="none" stroke="#C6CDD2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1px" data-seat="gallery"/>
+   <text transform="matrix(6.1232e-17 1 -1 6.1232e-17 -89.425 -303.94)" x="484.70203" y="-899.97748" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="16px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="484.70203" y="-899.97748" fill="#503FA5" font-family="Proxima Nova">GALLERY</tspan></text>
+  </g>
+ </g>
+</svg>

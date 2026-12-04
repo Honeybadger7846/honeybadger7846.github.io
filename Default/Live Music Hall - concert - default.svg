@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 424.53 557.85" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <rect x=".50013" y=".50002" width="423.53" height="94.118" fill="none" stroke="#C6CDD2"/>
+  <text x="212.265" y="47.559" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="35.392px" text-anchor="middle" xml:space="preserve"><tspan x="212.265" y="47.559" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">BÜHNE</tspan></text>
+ </g>
+ <g data-category="stehplatz">
+  <g data-section="stehplatz_stehplatz">
+   <rect x=".50016" y="117.05" width="423.53" height="440.31" fill="none" stroke="#C6CDD2" data-seat="stehplatz"/>
+   <text x="212.265" y="337.2" dominant-baseline="central" fill="#503FA5" font-family="Proxima Nova" font-size="18.667px" text-anchor="middle" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal" xml:space="preserve"><tspan x="212.265" y="337.2" fill="#503FA5" font-family="Proxima Nova" text-anchor="middle">STEHPLATZ</tspan></text>
+  </g>
+ </g>
+</svg>
